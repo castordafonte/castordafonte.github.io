@@ -270,7 +270,7 @@
         })();
     </script>
 
-    <link rel="stylesheet" href="styles.css?v=20261016c">
+    <link rel="stylesheet" href="styles.css?v=20261226b">
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet" media="print" onload="this.media='all'">
     <noscript><link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet"></noscript>
 </head>
@@ -298,6 +298,7 @@
                     <a href="#certificaciones" class="nav-link">Certificaciones</a>
                     <a href="#habilidades" class="nav-link">Habilidades</a>
                     <a href="#educacion" class="nav-link">Educación</a>
+                    <a href="proyectos.html" class="nav-link" data-i18n="navProjects">Proyectos</a>
                     <a href="#contacto" class="nav-link nav-link-cta">Contacto</a>
                 </div>
 
@@ -861,6 +862,33 @@
             </div>
         </section>
 
+        <!-- Proyectos -->
+        <section id="proyectos" class="section section-alt">
+            <div class="container">
+                <div class="section-head">
+                    <span class="section-eyebrow" data-i18n="prEyebrow">Open source</span>
+                    <h2 class="section-title" data-i18n="prTitle">Proyectos propios</h2>
+                </div>
+                <div class="project-grid">
+                    <article class="project-card reveal spotlight" id="waypoint-card">
+                        <img class="project-shot" src="assets/images/projects/waypoint/portada.jpg" alt="Captura de Waypoint en Business Central" width="900" height="384" loading="lazy">
+                        <div class="project-icon"><i class="fas fa-route" aria-hidden="true"></i></div>
+                        <h3>Waypoint</h3>
+                        <p data-i18n="wpDesc">Asistentes de configuración para Business Central definidos desde datos, sin escribir código. Cada paso abre cualquier página, valida campos y aplica valores por defecto.</p>
+                        <ul class="project-tags"><li>AL</li><li>BC 28</li><li>Assisted Setup</li><li>MIT</li></ul>
+                    </article>
+                    <article class="project-card reveal spotlight" id="showroom-card">
+                        <img class="project-shot" src="assets/images/projects/showroom/portada.jpg" alt="Captura de Showroom en Business Central" width="900" height="384" loading="lazy">
+                        <div class="project-icon"><i class="fas fa-database" aria-hidden="true"></i></div>
+                        <h3>Showroom</h3>
+                        <p data-i18n="srDesc">Genera datos de demo para cualquier extensión leyendo sus metadatos, directamente en Business Central o con ayuda de un asistente de IA.</p>
+                        <ul class="project-tags"><li>AL</li><li>BC 28</li><li>Demo data</li><li>IA</li><li>MIT</li></ul>
+                    </article>
+                </div>
+                <div class="project-more"><a href="proyectos.html" class="btn btn-outline" data-i18n="prSeeAll">Ver proyectos</a></div>
+            </div>
+        </section>
+
         <!-- Contacto -->
         <section id="contacto" class="section bg-dark">
             <div class="container">
@@ -935,6 +963,7 @@
                     <a href="#experiencia" class="footer-link" data-i18n="navExperience">Experiencia</a>
                     <a href="#certificaciones" class="footer-link" data-i18n="navCertifications">Certificaciones</a>
                     <a href="#habilidades" class="footer-link" data-i18n="navSkills">Habilidades</a>
+                    <a href="proyectos.html" class="footer-link" data-i18n="navProjects">Proyectos</a>
                     <a href="#contacto" class="footer-link" data-i18n="navContact">Contacto</a>
                 </nav>
                 <div class="footer-social">
@@ -956,8 +985,8 @@
 
     <!-- EmailJS SDK -->
     <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js" defer></script>
-    <script src="translations.js?v=20261019a" defer></script>
-    <script src="script.js?v=20261019a" defer></script>
+    <script src="translations.js?v=20261226b" defer></script>
+    <script src="script.js?v=20261226b" defer></script>
 </body>
 
 </html>

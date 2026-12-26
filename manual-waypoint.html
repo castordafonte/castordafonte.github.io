@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manual de Waypoint | Castor Dafonte</title>
+    <link rel="stylesheet" href="styles.css?v=20261226b">
+    <script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+</head>
+<body>
+    <main class="container manual">
+        <p><a href="proyectos.html">&larr; Proyectos</a></p>
+        <h1>Waypoint: manual de uso</h1>
+        <p>Waypoint crea asistentes de configuración (Assisted Setup) a partir de datos, sin código. Las capturas son de Business Central 29 con la empresa de demostración CRONUS.</p>
+        <h2>1. Lista de asistentes</h2>
+        <p>Busca <strong>Asistentes Waypoint</strong>. Verás cada asistente, sus pasos y quién lo completó.</p>
+        <img src="assets/images/projects/waypoint/lista.jpg" alt="Lista de asistentes" loading="lazy">
+        <h2>2. Crear un asistente</h2>
+        <p>En la lista, <strong>Inicio &gt; Nuevo asistente paso a paso</strong>.</p>
+        <img src="assets/images/projects/waypoint/nuevo.jpg" alt="Bienvenida del creador" loading="lazy">
+        <p>Indica código, descripción y el texto que verá el usuario.</p>
+        <img src="assets/images/projects/waypoint/describir.jpg" alt="Describir el asistente" loading="lazy">
+        <p>Añade una línea por paso: página que se abre (<code>Id. página</code>) y tabla que se comprueba (<code>Id. tabla</code>).</p>
+        <img src="assets/images/projects/waypoint/pasos.jpg" alt="Pasos" loading="lazy">
+        <p>Debajo, define los campos del paso. El selector muestra número, nombre y título.</p>
+        <img src="assets/images/projects/waypoint/campos.jpg" alt="Selector de campos" loading="lazy">
+        <p>Para cada campo puedes elegir la comprobación, un texto de ayuda y un valor por defecto.</p>
+        <img src="assets/images/projects/waypoint/campo.jpg" alt="Campo con comprobación y ayuda" loading="lazy">
+        <p>Pulsa <strong>Finalizar</strong> para guardar.</p>
+        <img src="assets/images/projects/waypoint/guardar.jpg" alt="Guardar" loading="lazy">
+        <h2>3. Ejecutar un asistente</h2>
+        <p>Selecciona el asistente y pulsa <strong>Iniciar asistente</strong>.</p>
+        <img src="assets/images/projects/waypoint/bienvenida.jpg" alt="Bienvenida" loading="lazy">
+        <p>Cada paso muestra el estado de las comprobaciones. <strong>Abrir página</strong> abre la configuración y <strong>Aplicar valores por defecto</strong> rellena solo los campos vacíos.</p>
+        <img src="assets/images/projects/waypoint/paso.jpg" alt="Paso con comprobaciones" loading="lazy">
+        <img src="assets/images/projects/waypoint/pagina.jpg" alt="Página de configuración" loading="lazy">
+        <p>Al final, <strong>Finalizar</strong> marca el asistente como completado.</p>
+        <img src="assets/images/projects/waypoint/fin.jpg" alt="Fin" loading="lazy">
+        <h2>4. Mover asistentes entre entornos</h2>
+        <p>En <strong>IA y ficheros</strong> tienes <strong>Exportar</strong> e <strong>Importar</strong> (JSON) y <strong>Generar con IA</strong>.</p>
+    </main>
+</body>
+</html>

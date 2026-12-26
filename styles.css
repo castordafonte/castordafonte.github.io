@@ -2147,3 +2147,30 @@ a.contact-item:hover {
         transform: none;
     }
 }
+
+/* ==========================================================================
+   Proyectos
+   ========================================================================== */
+.projects-page { padding-top: 9rem; min-height: 80vh; }
+.project-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 1.5rem; }
+.project-card { display: flex; flex-direction: column; gap: 0.9rem; padding: 2rem; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); box-shadow: var(--shadow-sm); }
+.project-card h2, .project-card h3 { font-family: var(--font-display); font-size: 1.35rem; color: var(--text); }
+.project-card p { color: var(--text-2); }
+.project-icon { display: grid; place-items: center; width: 56px; height: 56px; border-radius: var(--radius-sm); background: var(--brand-soft); color: var(--brand); font-size: 1.5rem; overflow: hidden; }
+.project-tags { display: flex; flex-wrap: wrap; gap: 0.4rem; list-style: none; margin-top: auto; }
+.project-tags li { font-family: var(--font-mono); font-size: 0.72rem; padding: 0.2rem 0.55rem; border-radius: 6px; background: var(--brand-soft); color: var(--brand); }
+.project-actions { display: flex; flex-wrap: wrap; gap: 0.6rem; }
+.project-card .project-soon { font-size: 0.8rem; }
+.project-more { text-align: center; margin-top: 2.5rem; }
+
+/* Siete enlaces no caben con la marca completa en portátiles estrechos */
+@media (min-width: 981px) and (max-width: 1240px) {
+    .nav .brand-text { display: none; }
+    .nav .nav-link { padding-inline: 0.5rem; font-size: 0.82rem; }
+}
+.project-shot { display: block; width: 100%; height: auto; border-radius: var(--radius-sm); border: 1px solid var(--border); }
+.project-grid { max-width: 1000px; margin-inline: auto; }
+.manual { max-width: 900px; margin-inline: auto; padding-top: 8rem; padding-bottom: 4rem; color: var(--text-2); }
+.manual h1, .manual h2 { font-family: var(--font-display); color: var(--text); margin: 2rem 0 0.75rem; }
+.manual p { margin-bottom: 0.9rem; }
+.manual img { display: block; width: 100%; height: auto; border: 1px solid var(--border); border-radius: var(--radius-sm); margin-bottom: 1.5rem; }

@@ -1,6 +1,18 @@
 // Translations for the website
 const translations = {
     es: {
+        prManual: 'Manual de uso',
+        navProjects: 'Proyectos',
+        prEyebrow: 'Open source',
+        prTitle: 'Proyectos propios',
+        prLead: 'Herramientas que construyo para quitarme trabajo repetitivo en proyectos de Business Central.',
+        prSeeAll: 'Ver proyectos',
+        prSoon: 'Disponible próximamente',
+        prDownloadApp: 'Descargar .app',
+        prMetaTitle: 'Proyectos | Castor Dafonte',
+        prMetaDescription: 'Proyectos propios de Castor Dafonte: extensiones y herramientas para Dynamics 365 Business Central.',
+        wpDesc: 'Asistentes de configuración para Business Central definidos desde datos, sin escribir código. Cada paso abre cualquier página, valida campos y aplica valores por defecto.',
+        srDesc: 'Genera datos de demo para cualquier extensión leyendo sus metadatos, directamente en Business Central o con ayuda de un asistente de IA.',
         // Meta tags
         metaTitle: "Castor Dafonte | Software Architect | Dynamics 365 Business Central & Power Platform",
         metaDescription: "Software Architect en Dynamics 365 Business Central y Power Platform. Más de 8 años diseñando, integrando y desplegando soluciones Microsoft.",
@@ -188,6 +200,18 @@ const translations = {
         footerMade: "Hecho en Vigo con HTML, CSS y JavaScript"
     },
     en: {
+        prManual: 'User guide (Spanish)',
+        navProjects: 'Projects',
+        prEyebrow: 'Open source',
+        prTitle: 'My projects',
+        prLead: 'Tools I build to get rid of repetitive work in Business Central projects.',
+        prSeeAll: 'View projects',
+        prSoon: 'Coming soon',
+        prDownloadApp: 'Download .app',
+        prMetaTitle: 'Projects | Castor Dafonte',
+        prMetaDescription: "Castor Dafonte's own projects: extensions and tools for Dynamics 365 Business Central.",
+        wpDesc: 'Data-driven setup wizards for Business Central, no code required. Each step opens any page, checks fields and applies default values.',
+        srDesc: 'Generates demo data for any extension from its metadata, right inside Business Central or with help from an AI assistant.',
         // Meta tags
         metaTitle: "Castor Dafonte | Software Architect | Dynamics 365 Business Central & Power Platform",
         metaDescription: "Software Architect for Dynamics 365 Business Central and Power Platform. Over 8 years designing, integrating and deploying Microsoft solutions.",
@@ -414,17 +438,20 @@ function updateLanguageButtons() {
 
 function updateMetaTags() {
     const t = translations[currentLang];
+    const isProjects = document.body.dataset.page === 'projects';
+    const title = isProjects ? t.prMetaTitle : t.metaTitle;
+    const description = isProjects ? t.prMetaDescription : t.metaDescription;
     document.documentElement.lang = currentLang;
-    document.title = t.metaTitle;
-    document.querySelector('meta[name="description"]').content = t.metaDescription;
+    document.title = title;
+    document.querySelector('meta[name="description"]').content = description;
     document.querySelector('meta[name="keywords"]').content = t.metaKeywords;
     document.querySelector('meta[name="language"]').content = currentLang === 'es' ? 'Spanish' : 'English';
 
     // Update Open Graph
-    document.querySelector('meta[property="og:title"]').content = t.metaTitle;
-    document.querySelector('meta[property="og:description"]').content = t.metaDescription;
-    document.querySelector('meta[property="twitter:title"]').content = t.metaTitle;
-    document.querySelector('meta[property="twitter:description"]').content = t.metaDescription;
+    document.querySelector('meta[property="og:title"]').content = title;
+    document.querySelector('meta[property="og:description"]').content = description;
+    document.querySelector('meta[property="twitter:title"]').content = title;
+    document.querySelector('meta[property="twitter:description"]').content = description;
 }
 
 function updatePageContent() {
@@ -449,6 +476,9 @@ function updatePageContent() {
         const value = t[el.dataset.i18n];
         if (value !== undefined) el.textContent = value;
     });
+
+    // El resto son textos propios de la portada
+    if (document.body.dataset.page === 'projects') return;
 
     // Hero
     document.querySelector('.hero-title').textContent = t.heroTitle;
