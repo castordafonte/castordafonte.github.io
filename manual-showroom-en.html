@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Showroom user manual | Castor Dafonte</title>
+    <link rel="stylesheet" href="styles.css?v=20261227a">
+    <script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+</head>
+<body>
+    <main class="container manual">
+        <p><a href="proyectos.html">&larr; Projects</a></p>
+        <h1>Showroom: user manual</h1>
+        <p>Showroom creates demo data for any Business Central extension. Its main feature is <strong>AI import</strong>: your AI coding assistant reads the source code of the extension, writes data that makes sense for the business, and you import it. Use it in a sandbox or test company.</p>
+        <p>The example is <strong>Equipment Rental Sample</strong>, a small extension for a construction equipment rental company: rental setup, equipment categories, equipment and rental contracts.</p>
+        <h2>1. Create a showroom</h2>
+        <p>Search for <strong>Showroom Demos</strong> and choose to create one with the wizard.</p>
+        <img src="assets/images/projects/showroom/welcome.jpg" alt="Welcome" loading="lazy">
+        <p>Choose the installed extension.</p>
+        <img src="assets/images/projects/showroom/extension.jpg" alt="Choose the extension" loading="lazy">
+        <p>Describe the business scenario. This text guides the assistant.</p>
+        <img src="assets/images/projects/showroom/describe.jpg" alt="Use case" loading="lazy">
+        <p>Review the tables of the extension and how many records you want in each one.</p>
+        <img src="assets/images/projects/showroom/tables.jpg" alt="Tables" loading="lazy">
+        <p>Keep <strong>Download the template and the AI instructions</strong> and choose <strong>Finish</strong>.</p>
+        <img src="assets/images/projects/showroom/generate.jpg" alt="Generation options" loading="lazy">
+        <h2>2. Ask your AI assistant</h2>
+        <p>From the showroom, <strong>Generate with AI</strong> shows the whole process: export <code>showroom-data.json</code> and <code>showroom-prompt.md</code>, and save both in the root folder of the AL project of the extension. Business Central sends nothing to any AI service.</p>
+        <img src="assets/images/projects/showroom/ai.jpg" alt="Generate with AI" loading="lazy">
+        <p>Open your AI coding assistant in that project and ask:</p>
+        <blockquote>Follow the instructions in showroom-prompt.md</blockquote>
+        <p>It reads the source code and fills in the records: equipment with its category and daily rate, contracts with valid dates and rates that match the equipment.</p>
+        <h2>3. Import the data</h2>
+        <p>Choose <strong>Import Data</strong> and select the completed <code>showroom-data.json</code>.</p>
+        <img src="assets/images/projects/showroom/result.jpg" alt="Import result" loading="lazy">
+        <p>References to standard tables that the file leaves out, such as the customer of a contract, are filled with existing records.</p>
+        <img src="assets/images/projects/showroom/categories.jpg" alt="Equipment categories" loading="lazy">
+        <img src="assets/images/projects/showroom/equipment.jpg" alt="Rental equipment" loading="lazy">
+        <img src="assets/images/projects/showroom/contracts.jpg" alt="Rental contracts" loading="lazy">
+        <h2>4. Manage the showroom</h2>
+        <p><strong>Results &gt; Generation Log</strong> explains any value that could not be written, and <strong>Results &gt; Delete Generated Data</strong> removes what the showroom created. <strong>Generate Basic Data (No AI)</strong> fills simple tables without an assistant.</p>
+        <img src="assets/images/projects/showroom/card.jpg" alt="Showroom card" loading="lazy">
+    </main>
+</body>
+</html>
