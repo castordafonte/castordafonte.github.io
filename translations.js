@@ -479,6 +479,11 @@ function updatePageContent() {
         link.href = `manual-${link.dataset.manual}${currentLang === 'en' ? '-en' : ''}.html`;
     });
 
+    // Las capturas de las tarjetas van en el idioma de la página
+    document.querySelectorAll('img[data-shot]').forEach(img => {
+        img.src = `assets/images/projects/${img.dataset.shot}/${currentLang === 'en' ? '' : 'es/'}portada.jpg`;
+    });
+
     // El resto son textos propios de la portada
     if (document.body.dataset.page === 'projects') return;
 
