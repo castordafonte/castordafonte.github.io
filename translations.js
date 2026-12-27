@@ -10,7 +10,7 @@ const translations = {
         prDownloadApp: 'Descargar .app',
         prMetaTitle: 'Proyectos | Castor Dafonte',
         prMetaDescription: 'Proyectos propios de Castor Dafonte: extensiones y herramientas para Dynamics 365 Business Central.',
-        wpSub: 'Asistente configurable para BC',
+        wpSub: 'Asistentes configurables para BC',
         srSub: 'Generador de datos de demo para BC',
         wpDesc: 'Asistentes de configuración para Business Central sin código. Lo principal: tu asistente de IA lee el código de una extensión, escribe el asistente y lo importas en Business Central.',
         srDesc: 'Datos de demo para cualquier extensión de Business Central. Lo principal: tu asistente de IA lee el código, escribe datos con sentido para el negocio y los importas.',
