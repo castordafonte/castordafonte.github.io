@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Waypoint user manual | Castor Dafonte</title>
+    <link rel="stylesheet" href="styles.css?v=20261227a">
+    <script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+</head>
+<body>
+    <main class="container manual">
+        <p><a href="proyectos.html">&larr; Projects</a></p>
+        <h1>Waypoint: user manual</h1>
+        <p>Waypoint builds Business Central setup wizards from data, with no code. Its main feature is <strong>AI import</strong>: your AI coding assistant reads the source code of an extension, writes the wizard, and you import it into Business Central.</p>
+        <p>The example is <strong>Equipment Rental Sample</strong>, a small extension for a construction equipment rental company: rental setup, equipment categories, equipment and rental contracts.</p>
+        <h2>1. Generate a wizard with AI</h2>
+        <p>Search for <strong>Generate a Wizard with AI</strong>, read the conditions and accept them. Nothing is sent to any AI service from Business Central.</p>
+        <img src="assets/images/projects/waypoint/ai.jpg" alt="Choose the installed extension" loading="lazy">
+        <p>Choose the extension you want to configure.</p>
+        <img src="assets/images/projects/waypoint/ai-lookup.jpg" alt="Extension lookup" loading="lazy">
+        <p>Download the two files with <strong>Export Template</strong> (<code>waypoint-template.json</code>) and <strong>Export AI Instructions</strong> (<code>waypoint-prompt.md</code>). Save both in the root folder of the AL project of the extension.</p>
+        <p>Open your AI coding assistant in that project and ask:</p>
+        <blockquote>Follow the instructions in waypoint-prompt.md</blockquote>
+        <p>It reads the tables and pages of the extension and fills in the template with the steps, the fields to check, the help texts and the default values.</p>
+        <h2>2. Import the wizard</h2>
+        <p>Choose <strong>Import Wizard</strong> and select the completed <code>waypoint-template.json</code>.</p>
+        <img src="assets/images/projects/waypoint/import.jpg" alt="Import dialog" loading="lazy">
+        <img src="assets/images/projects/waypoint/imported.jpg" alt="Wizard imported" loading="lazy">
+        <p>The wizard arrives disabled. Review it and enable it. For the sample, the assistant wrote three steps: number series, rental setup and equipment categories.</p>
+        <img src="assets/images/projects/waypoint/review.jpg" alt="Imported wizard" loading="lazy">
+        <h2>3. Run the wizard</h2>
+        <p>Choose <strong>Start Wizard</strong>.</p>
+        <img src="assets/images/projects/waypoint/welcome.jpg" alt="Welcome" loading="lazy">
+        <p>Each step shows which fields still need attention, with the help text written for them.</p>
+        <img src="assets/images/projects/waypoint/setup-pending.jpg" alt="Pending checks" loading="lazy">
+        <p><strong>Open Page</strong> opens the setup page without leaving the wizard. The checks refresh when you close it.</p>
+        <img src="assets/images/projects/waypoint/setup-page.jpg" alt="Setup page" loading="lazy">
+        <p><strong>Apply Defaults</strong> fills only the blank fields.</p>
+        <img src="assets/images/projects/waypoint/setup-ok.jpg" alt="All checks passed" loading="lazy">
+        <p>The last page confirms that everything is in place. <strong>Finish</strong> marks the wizard as completed.</p>
+        <img src="assets/images/projects/waypoint/done.jpg" alt="Finished" loading="lazy">
+        <h2>4. Adjust a wizard by hand</h2>
+        <p><strong>Edit Step by Step</strong> lets you change anything the assistant wrote, or build a wizard from scratch.</p>
+        <img src="assets/images/projects/waypoint/edit-describe.jpg" alt="Describe the wizard" loading="lazy">
+        <p>One line per step: the page to open and the table to check.</p>
+        <img src="assets/images/projects/waypoint/edit-steps.jpg" alt="Steps" loading="lazy">
+        <p>For each field: the check, the help text and the default value.</p>
+        <img src="assets/images/projects/waypoint/edit-fields.jpg" alt="Fields" loading="lazy">
+        <h2>5. Move wizards between environments</h2>
+        <p><strong>AI and Files</strong> has <strong>Export</strong> and <strong>Import</strong> (JSON).</p>
+    </main>
+</body>
+</html>

@@ -2173,3 +2173,4 @@ a.contact-item:hover {
 .manual h1, .manual h2 { font-family: var(--font-display); color: var(--text); margin: 2rem 0 0.75rem; }
 .manual p { margin-bottom: 0.9rem; }
 .manual img { display: block; width: 100%; height: auto; border: 1px solid var(--border); border-radius: var(--radius-sm); margin-bottom: 1.5rem; }
+.manual blockquote { margin: 0 0 1rem; padding-left: 1rem; border-left: 3px solid var(--border); }
