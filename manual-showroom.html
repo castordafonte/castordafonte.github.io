@@ -4,36 +4,42 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Manual de Showroom | Castor Dafonte</title>
-    <link rel="stylesheet" href="styles.css?v=20261226b">
+    <link rel="stylesheet" href="styles.css?v=20261227a">
     <script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
 </head>
 <body>
     <main class="container manual">
         <p><a href="proyectos.html">&larr; Proyectos</a></p>
         <h1>Showroom: manual de uso</h1>
-        <p>Showroom genera datos de demo para cualquier extensión leyendo sus metadatos. Úsalo en un sandbox o empresa de pruebas. Las capturas son de Business Central 29 con CRONUS.</p>
+        <p>Showroom genera datos de demo para cualquier extensión de Business Central. Su pieza central es la <strong>importación con IA</strong>: tu asistente de programación lee el código de la extensión, escribe datos con sentido para el negocio y tú los importas. Úsalo en un sandbox o empresa de pruebas.</p>
+        <p>El ejemplo es <strong>Equipment Rental Sample</strong>, una extensión sencilla para una empresa de alquiler de maquinaria de construcción: configuración, categorías, máquinas y contratos.</p>
         <h2>1. Crear una demo</h2>
-        <p>Busca <strong>Demos Showroom</strong> y elige <strong>Crear con el asistente</strong>.</p>
-        <img src="assets/images/projects/showroom/es/vacio.jpg" alt="Lista vacía" loading="lazy">
-        <img src="assets/images/projects/showroom/es/bienvenida.jpg" alt="Bienvenida" loading="lazy">
+        <p>Busca <strong>Demos Showroom</strong> y créala con el asistente.</p>
+        <img src="assets/images/projects/showroom/es/welcome.jpg" alt="Bienvenida" loading="lazy">
         <p>Elige la extensión instalada.</p>
         <img src="assets/images/projects/showroom/es/extension.jpg" alt="Elegir extensión" loading="lazy">
-        <p>Describe el caso de uso y ajusta fechas e importes.</p>
-        <img src="assets/images/projects/showroom/es/describir.jpg" alt="Describir" loading="lazy">
-        <p>Revisa las tablas propuestas y cuántos registros quieres en cada una.</p>
-        <img src="assets/images/projects/showroom/es/tablas.jpg" alt="Tablas" loading="lazy">
-        <h2>2. Generar los datos</h2>
-        <p>Tienes dos opciones: descargar la plantilla y las instrucciones para tu asistente de IA (recomendada para datos realistas) o generar datos básicos en el momento.</p>
-        <img src="assets/images/projects/showroom/es/generar.jpg" alt="Opciones de generación" loading="lazy">
-        <img src="assets/images/projects/showroom/es/confirmar.jpg" alt="Confirmación" loading="lazy">
-        <h2>3. Revisar el resultado</h2>
-        <p>Si algún campo no se pudo rellenar, Showroom lo indica y guarda el motivo en el <strong>Registro de generación</strong>.</p>
-        <img src="assets/images/projects/showroom/es/resultado.jpg" alt="Resultado" loading="lazy">
-        <img src="assets/images/projects/showroom/es/registro.jpg" alt="Registro de generación" loading="lazy">
-        <img src="assets/images/projects/showroom/es/lista.jpg" alt="Lista con totales" loading="lazy">
-        <p>Desde la ficha puedes regenerar, editar paso a paso o usar <strong>Resultados &gt; Eliminar datos generados</strong>.</p>
-        <img src="assets/images/projects/showroom/es/ficha.jpg" alt="Ficha" loading="lazy">
-        <p>Los registros de tablas hijas cuelgan de los creados en la misma ejecución; si no los hay, de registros existentes. Genera solo en entornos de prueba.</p>
+        <p>Describe el escenario de negocio. Este texto guía a la IA.</p>
+        <img src="assets/images/projects/showroom/es/describe.jpg" alt="Caso de uso" loading="lazy">
+        <p>Revisa las tablas de la extensión y cuántos registros quieres en cada una.</p>
+        <img src="assets/images/projects/showroom/es/tables.jpg" alt="Tablas" loading="lazy">
+        <p>Deja marcada <strong>Descargar la plantilla y las instrucciones para la IA</strong> y pulsa <strong>Finalizar</strong>.</p>
+        <img src="assets/images/projects/showroom/es/generate.jpg" alt="Opciones de generación" loading="lazy">
+        <h2>2. Pedir los datos a tu asistente de IA</h2>
+        <p>Desde la demo, <strong>Generar con IA</strong> muestra el proceso completo: exporta <code>showroom-data.json</code> y <code>showroom-prompt.md</code> y guarda ambos en la raíz del proyecto AL de la extensión. Business Central no envía nada a ningún servicio de IA.</p>
+        <img src="assets/images/projects/showroom/es/ai.jpg" alt="Generar con IA" loading="lazy">
+        <p>Abre tu asistente de programación en ese proyecto y pídele:</p>
+        <blockquote>Follow the instructions in showroom-prompt.md</blockquote>
+        <p>Lee el código y rellena los registros: máquinas con su categoría y tarifa, contratos con fechas válidas y precios coherentes con la máquina.</p>
+        <h2>3. Importar los datos</h2>
+        <p>Pulsa <strong>Importar datos</strong> y elige el <code>showroom-data.json</code> completado.</p>
+        <img src="assets/images/projects/showroom/es/result.jpg" alt="Resultado de la importación" loading="lazy">
+        <p>Las referencias a tablas estándar que el fichero omite, como el cliente del contrato, se rellenan con registros existentes.</p>
+        <img src="assets/images/projects/showroom/es/categories.jpg" alt="Categorías" loading="lazy">
+        <img src="assets/images/projects/showroom/es/equipment.jpg" alt="Máquinas" loading="lazy">
+        <img src="assets/images/projects/showroom/es/contracts.jpg" alt="Contratos" loading="lazy">
+        <h2>4. Gestionar la demo</h2>
+        <p><strong>Resultados &gt; Registro de generación</strong> explica cualquier valor que no se pudo escribir y <strong>Resultados &gt; Eliminar datos generados</strong> borra lo creado. <strong>Generar datos básicos (sin IA)</strong> rellena tablas sencillas sin asistente.</p>
+        <img src="assets/images/projects/showroom/es/card.jpg" alt="Ficha de la demo" loading="lazy">
     </main>
 </body>
 </html>
