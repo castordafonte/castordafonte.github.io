@@ -10,6 +10,8 @@ const translations = {
         prDownloadApp: 'Descargar .app',
         prMetaTitle: 'Proyectos | Castor Dafonte',
         prMetaDescription: 'Proyectos propios de Castor Dafonte: extensiones y herramientas para Dynamics 365 Business Central.',
+        wpSub: 'Asistente configurable para BC',
+        srSub: 'Generador de datos de demo para BC',
         wpDesc: 'Asistentes de configuración para Business Central sin código. Lo principal: tu asistente de IA lee el código de una extensión, escribe el asistente y lo importas en Business Central.',
         srDesc: 'Datos de demo para cualquier extensión de Business Central. Lo principal: tu asistente de IA lee el código, escribe datos con sentido para el negocio y los importas.',
         // Meta tags
@@ -208,6 +210,8 @@ const translations = {
         prDownloadApp: 'Download .app',
         prMetaTitle: 'Projects | Castor Dafonte',
         prMetaDescription: "Castor Dafonte's own projects: extensions and tools for Dynamics 365 Business Central.",
+        wpSub: 'Configurable Wizard for BC',
+        srSub: 'Demo Data Generator for BC',
         wpDesc: 'No-code setup wizards for Business Central. At its core: your AI assistant reads the source code of an extension, writes the wizard and you import it into Business Central.',
         srDesc: 'Demo data for any Business Central extension. At its core: your AI assistant reads the source code, writes data that makes sense for the business and you import it.',
         // Meta tags

@@ -2155,6 +2155,7 @@ a.contact-item:hover {
 .project-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 1.5rem; }
 .project-card { display: flex; flex-direction: column; gap: 0.9rem; padding: 2rem; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); box-shadow: var(--shadow-sm); }
 .project-card h2, .project-card h3 { font-family: var(--font-display); font-size: 1.35rem; color: var(--text); }
+.title-sub { display: block; font-size: 0.72em; font-weight: 500; color: var(--text-2); }
 .project-card p { color: var(--text-2); }
 .project-icon { display: grid; place-items: center; width: 56px; height: 56px; border-radius: var(--radius-sm); background: var(--brand-soft); color: var(--brand); font-size: 1.5rem; overflow: hidden; }
 .project-tags { display: flex; flex-wrap: wrap; gap: 0.4rem; list-style: none; margin-top: auto; }
