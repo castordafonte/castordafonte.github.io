@@ -2160,7 +2160,6 @@ a.contact-item:hover {
 .project-tags { display: flex; flex-wrap: wrap; gap: 0.4rem; list-style: none; margin-top: auto; }
 .project-tags li { font-family: var(--font-mono); font-size: 0.72rem; padding: 0.2rem 0.55rem; border-radius: 6px; background: var(--brand-soft); color: var(--brand); }
 .project-actions { display: flex; flex-wrap: wrap; gap: 0.6rem; }
-.project-card .project-soon { font-size: 0.8rem; }
 .project-more { text-align: center; margin-top: 2.5rem; }
 
 /* Siete enlaces no caben con la marca completa en portátiles estrechos */
