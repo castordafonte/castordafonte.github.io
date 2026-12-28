@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es" data-theme="dark">
 
 <head>
     <meta charset="UTF-8">
@@ -11,9 +11,8 @@
         content="Software Architect especializado en IA y Dynamics 365 Business Central: agentes con Copilot Studio, Power Platform y proyectos open source en AL.">
     <meta name="author" content="Castor Dafonte">
     <meta name="robots" content="index, follow">
-    <meta name="theme-color" content="#f6f8fb" media="(prefers-color-scheme: light)">
-    <meta name="theme-color" content="#0b1120" media="(prefers-color-scheme: dark)">
-    <meta name="color-scheme" content="light dark">
+    <meta name="theme-color" content="#0b1120">
+    <meta name="color-scheme" content="dark light">
 
     <!-- Google Search Console Verification -->
     <meta name="google-site-verification" content="Y0vDOIiHMZx0ZpnEfw2BaxDUkBju8koKyHHLoNokgQc" />
@@ -291,7 +290,7 @@
         })();
     </script>
 
-    <link rel="stylesheet" href="styles.css?v=20261228a">
+    <link rel="stylesheet" href="styles.css?v=20261228b">
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet" media="print" onload="this.media='all'">
     <noscript><link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet"></noscript>
 </head>
@@ -454,23 +453,46 @@
                 <div class="section-head">
                     <h2 class="section-title" data-i18n="prTitle">Proyectos propios</h2>
                 </div>
-                <div class="project-grid">
-                    <article class="project-card reveal spotlight" id="waypoint-card">
-                        <img class="project-shot" src="assets/images/projects/waypoint/es/portada.jpg" data-shot="waypoint" alt="Captura de Waypoint en Business Central" width="900" height="384" loading="lazy">
-                        <div class="project-icon"><i class="fas fa-route" aria-hidden="true"></i></div>
-                        <h3><a href="waypoint.html" class="card-link">Waypoint</a><span class="title-sub" data-i18n="wpSub">Asistentes configurables para BC</span></h3>
-                        <p data-i18n="wpDesc">Asistentes de configuración para Business Central sin código. Lo principal: tu asistente de IA lee el código de una extensión, escribe el asistente y lo importas en Business Central.</p>
-                        <ul class="project-tags"><li>AL</li><li>BC 28</li><li>Assisted Setup</li><li>MIT</li></ul>
+                <div class="showcases">
+                    <article class="showcase reveal" id="waypoint-card">
+                        <div class="showcase-text">
+                            <h3><a href="waypoint.html" class="card-link">Waypoint</a><span class="title-sub" data-i18n="wpSub">Asistentes configurables para BC</span></h3>
+                            <p data-i18n="wpDesc">Asistentes de configuración para Business Central sin código. Lo principal: tu asistente de IA lee el código de una extensión, escribe el asistente y lo importas en Business Central.</p>
+                            <ul class="project-tags"><li>AL</li><li>BC 28</li><li>Assisted Setup</li><li>MIT</li></ul>
+                            <div class="project-actions">
+                                <a href="waypoint.html" class="btn btn-primary" data-i18n="prMore">Ver el proyecto</a>
+                                <a href="https://github.com/castordafonte/bc-waypoint" target="_blank" rel="noopener" class="btn btn-outline"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a>
+                            </div>
+                        </div>
+                        <figure class="showcase-media">
+                            <div class="shot-tabs" role="group" aria-label="Waypoint">
+                                <button type="button" class="shot-tab active" aria-pressed="true" data-src="assets/images/projects/waypoint/es/ai.jpg" data-alt-key="tabGenerate" data-alt="Generar un asistente con IA" data-i18n="tabGenerate">1. Generar con IA</button>
+                                <button type="button" class="shot-tab" aria-pressed="false" data-src="assets/images/projects/waypoint/es/imported.jpg" data-alt-key="tabImport" data-alt="Asistente importado" data-i18n="tabImport">2. Importar</button>
+                                <button type="button" class="shot-tab" aria-pressed="false" data-src="assets/images/projects/waypoint/es/setup-pending.jpg" data-alt-key="tabRun" data-alt="Asistente en ejecución" data-i18n="tabRun">3. Ejecutar</button>
+                            </div>
+                            <img class="showcase-shot" src="assets/images/projects/waypoint/es/ai.jpg" alt="Generar un asistente con IA" width="1528" height="698" loading="lazy">
+                        </figure>
                     </article>
-                    <article class="project-card reveal spotlight" id="showroom-card">
-                        <img class="project-shot" src="assets/images/projects/showroom/es/portada.jpg" data-shot="showroom" alt="Captura de Showroom en Business Central" width="900" height="384" loading="lazy">
-                        <div class="project-icon"><i class="fas fa-database" aria-hidden="true"></i></div>
-                        <h3><a href="showroom.html" class="card-link">Showroom</a><span class="title-sub" data-i18n="srSub">Generador de datos de demo para BC</span></h3>
-                        <p data-i18n="srDesc">Datos de demo para cualquier extensión de Business Central. Lo principal: tu asistente de IA lee el código, escribe datos con sentido para el negocio y los importas.</p>
-                        <ul class="project-tags"><li>AL</li><li>BC 28</li><li>Demo data</li><li>IA</li><li>MIT</li></ul>
+                    <article class="showcase reveal" id="showroom-card">
+                        <div class="showcase-text">
+                            <h3><a href="showroom.html" class="card-link">Showroom</a><span class="title-sub" data-i18n="srSub">Generador de datos de demo para BC</span></h3>
+                            <p data-i18n="srDesc">Datos de demo para cualquier extensión de Business Central. Lo principal: tu asistente de IA lee el código, escribe datos con sentido para el negocio y los importas.</p>
+                            <ul class="project-tags"><li>AL</li><li>BC 28</li><li data-i18n="tagDemo">Datos de demo</li><li data-i18n="navAI">IA</li><li>MIT</li></ul>
+                            <div class="project-actions">
+                                <a href="showroom.html" class="btn btn-primary" data-i18n="prMore">Ver el proyecto</a>
+                                <a href="https://github.com/castordafonte/bc-showroom" target="_blank" rel="noopener" class="btn btn-outline"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a>
+                            </div>
+                        </div>
+                        <figure class="showcase-media">
+                            <div class="shot-tabs" role="group" aria-label="Showroom">
+                                <button type="button" class="shot-tab active" aria-pressed="true" data-src="assets/images/projects/showroom/es/ai.jpg" data-alt-key="tabGenerate" data-alt="Generar datos con IA" data-i18n="tabGenerate">1. Generar con IA</button>
+                                <button type="button" class="shot-tab" aria-pressed="false" data-src="assets/images/projects/showroom/es/result.jpg" data-alt-key="tabImport" data-alt="Registros insertados" data-i18n="tabImport">2. Importar</button>
+                                <button type="button" class="shot-tab" aria-pressed="false" data-src="assets/images/projects/showroom/es/equipment.jpg" data-alt-key="tabData" data-alt="Maquinaria creada en Business Central" data-i18n="tabData">3. Datos en BC</button>
+                            </div>
+                            <img class="showcase-shot" src="assets/images/projects/showroom/es/ai.jpg" alt="Generar datos con IA" width="1528" height="698" loading="lazy">
+                        </figure>
                     </article>
                 </div>
-                <div class="project-more"><a href="proyectos.html" class="btn btn-outline" data-i18n="prSeeAll">Ver proyectos</a></div>
             </div>
         </section>
 
@@ -498,20 +520,7 @@
                             <li><i class="fas fa-rocket" aria-hidden="true"></i><span data-i18n="aboutHighlight3">CI/CD en Azure DevOps y agentes con Copilot Studio</span></li>
                         </ul>
                     </div>
-                    <div class="about-stats">
-                        <div class="stat reveal spotlight">
-                            <span class="stat-number" data-target="8">8</span>
-                            <span class="stat-label">Años de experiencia</span>
-                        </div>
-                        <div class="stat reveal spotlight">
-                            <span class="stat-number" data-target="27">27</span>
-                            <span class="stat-label">Certificaciones Microsoft</span>
-                        </div>
-                        <div class="stat reveal spotlight">
-                            <span class="stat-number" data-target="5">5</span>
-                            <span class="stat-label">Plataformas Microsoft</span>
-                        </div>
-                    </div>
+                
                 </div>
             </div>
         </section>
@@ -579,8 +588,20 @@
                     Haz clic en cada certificación para ver la verificación oficial de Microsoft Learn
                 </p>
 
-                <!-- Expert Level -->
-                <h3 class="cert-level-title cert-level-expert">Expert Level</h3>
+                <ul class="top-certs">
+                    <li class="top-cert top-cert-ai"><a href="https://learn.microsoft.com/en-us/users/castordafonte/credentials/8976e93e6ec3e4ef" target="_blank" rel="noopener"><strong>Agentic AI Business Solutions Architect</strong><span>Expert</span></a></li>
+                    <li class="top-cert top-cert-ai"><a href="https://learn.microsoft.com/en-us/users/castordafonte/credentials/8c741ed3c6a8111f" target="_blank" rel="noopener"><strong>AI Transformation Leader</strong><span>AI</span></a></li>
+                    <li class="top-cert top-cert-ai"><a href="https://learn.microsoft.com/en-us/users/castordafonte/credentials/7658573620cbec43" target="_blank" rel="noopener"><strong>AI Business Professional</strong><span>AI</span></a></li>
+                    <li class="top-cert top-cert-ai"><a href="https://learn.microsoft.com/en-us/users/castordafonte/credentials/85db3afb8d773d21" target="_blank" rel="noopener"><strong>Applied Skills: agents in Copilot Studio</strong><span>Applied Skills</span></a></li>
+                    <li class="top-cert top-cert-ai"><a href="https://www.credly.com/badges/6dd36d24-836b-401f-b010-c6e8de105cc0" target="_blank" rel="noopener"><strong>Transform AI with Business Central</strong><span>Proficient</span></a></li>
+                    <li class="top-cert top-cert-bc"><a href="https://learn.microsoft.com/en-us/credentials/certifications/d365-business-central-developer-associate/" target="_blank" rel="noopener"><strong>Business Central Developer</strong><span>Associate</span></a></li>
+                    <li class="top-cert top-cert-bc"><a href="https://learn.microsoft.com/en-us/users/castordafonte/credentials/cc60e7840ae3a" target="_blank" rel="noopener"><strong>Business Central Functional Consultant</strong><span>Associate</span></a></li>
+                    <li class="top-cert top-cert-bc"><a href="https://learn.microsoft.com/en-us/users/castordafonte/credentials/6f9cc9c2dfbe6c6e" target="_blank" rel="noopener"><strong>Power Platform Solution Architect</strong><span>Expert</span></a></li>
+                </ul>
+                <details class="all-certs">
+                    <summary class="btn btn-outline" data-i18n="certAll">Ver todas las certificaciones</summary>
+                    <!-- Expert Level -->
+                <h3 class="cert-level-title cert-level-expert">Experto</h3>
                 <div class="certifications-grid">
                     <div class="cert-card reveal spotlight">
                         <img src="assets/images/microsoft-certified-expert-badge.svg" alt="Expert Badge" class="cert-badge" width="80" height="80" loading="lazy">
@@ -611,7 +632,7 @@
                 </div>
 
                 <!-- AI Expert -->
-                <h3 class="cert-level-title cert-level-ai">AI Expert</h3>
+                <h3 class="cert-level-title cert-level-ai">IA y Copilot</h3>
                 <div class="certifications-grid">
                     <div class="cert-card reveal spotlight">
                         <img src="assets/images/ai-business-professional.svg" alt="AI Business Professional Badge" class="cert-badge" width="80" height="80" loading="lazy">
@@ -628,15 +649,6 @@
                             <h4>Transform AI with Business Central - Proficient</h4>
                             <p class="cert-skills">IA en Business Central • Funciones Copilot • Procesos empresariales con IA • Automatización inteligente</p>
                             <a href="https://www.credly.com/badges/6dd36d24-836b-401f-b010-c6e8de105cc0" target="_blank" rel="noopener" class="cert-verify-link"><i class="fas fa-external-link-alt"></i> Verificar certificación</a>
-                        </div>
-                    </div>
-
-                    <div class="cert-card reveal spotlight">
-                        <img src="assets/images/azureMigrate.png" alt="Azure Migrate Badge" class="cert-badge" width="80" height="80" loading="lazy">
-                        <div class="cert-info">
-                            <h4>Azure: Migrate and Modernize - Proficient</h4>
-                            <p class="cert-skills">Migración Azure • Modernización cloud • Optimización de infraestructura • Servicios Azure</p>
-                            <a href="https://www.credly.com/badges/6000980f-8ff5-40fa-87bb-0007f699e7c8" target="_blank" rel="noopener" class="cert-verify-link"><i class="fas fa-external-link-alt"></i> Verificar certificación</a>
                         </div>
                     </div>
 
@@ -676,18 +688,10 @@
                         </div>
                     </div>
 
-                    <div class="cert-card reveal spotlight">
-                        <img src="assets/images/github-foundations.svg" alt="GitHub Foundations Badge" class="cert-badge" width="80" height="80" loading="lazy">
-                        <div class="cert-info">
-                            <h4>GitHub Foundations</h4>
-                            <p class="cert-skills">Git fundamentals • GitHub collaboration • Version control</p>
-                            <a href="https://learn.microsoft.com/en-us/users/castordafonte/credentials/636d0c5b30b515a1" target="_blank" rel="noopener" class="cert-verify-link"><i class="fas fa-external-link-alt"></i> Verificar certificación</a>
-                        </div>
-                    </div>
                 </div>
 
                 <!-- Associate Level -->
-                <h3 class="cert-level-title cert-level-associate">Associate Level</h3>
+                <h3 class="cert-level-title cert-level-associate">Asociado</h3>
                 <div class="certifications-grid">
                     <div class="cert-card reveal spotlight">
                         <img src="assets/images/microsoft-certified-associate-badge.svg" alt="Associate Badge" class="cert-badge" width="80" height="80" loading="lazy">
@@ -745,7 +749,7 @@
                 </div>
 
                 <!-- Fundamentals -->
-                <h3 class="cert-level-title cert-level-fundamentals">Fundamentals</h3>
+                <h3 class="cert-level-title cert-level-fundamentals">Fundamentos</h3>
                 <div class="certifications-grid">
                     <div class="cert-card reveal spotlight">
                         <img src="assets/images/microsoft-certified-fundamentals-badge.svg" alt="Fundamentals Badge" class="cert-badge" width="80" height="80" loading="lazy">
@@ -803,8 +807,26 @@
                 </div>
 
                 <!-- Otras certificaciones -->
-                <h3 class="cert-level-title cert-level-other">Otras Certificaciones</h3>
+                <h3 class="cert-level-title cert-level-other">Otras certificaciones</h3>
                 <div class="certifications-grid">
+                    <div class="cert-card reveal spotlight">
+                        <img src="assets/images/azureMigrate.png" alt="Azure Migrate Badge" class="cert-badge" width="80" height="80" loading="lazy">
+                        <div class="cert-info">
+                            <h4>Azure: Migrate and Modernize - Proficient</h4>
+                            <p class="cert-skills">Migración Azure • Modernización cloud • Optimización de infraestructura • Servicios Azure</p>
+                            <a href="https://www.credly.com/badges/6000980f-8ff5-40fa-87bb-0007f699e7c8" target="_blank" rel="noopener" class="cert-verify-link"><i class="fas fa-external-link-alt"></i> Verificar certificación</a>
+                        </div>
+                    </div>
+
+                    <div class="cert-card reveal spotlight">
+                        <img src="assets/images/github-foundations.svg" alt="GitHub Foundations Badge" class="cert-badge" width="80" height="80" loading="lazy">
+                        <div class="cert-info">
+                            <h4>GitHub Foundations</h4>
+                            <p class="cert-skills">Git fundamentals • GitHub collaboration • Version control</p>
+                            <a href="https://learn.microsoft.com/en-us/users/castordafonte/credentials/636d0c5b30b515a1" target="_blank" rel="noopener" class="cert-verify-link"><i class="fas fa-external-link-alt"></i> Verificar certificación</a>
+                        </div>
+                    </div>
+
                     <div class="cert-card reveal spotlight">
                         <img src="assets/images/ms-100.png" alt="MS-100 Badge" class="cert-badge" width="80" height="80" loading="lazy">
                         <div class="cert-info">
@@ -850,6 +872,7 @@
                         </div>
                     </div>
                 </div>
+                </details>
             </div>
         </section>
 
@@ -859,87 +882,13 @@
                 <div class="section-head">
                     <h2 class="section-title">Habilidades Técnicas</h2>
                 </div>
-                <div class="skills-grid">
-                    <div class="skill-category skill-ai reveal spotlight">
-                        <div class="skill-icon"><i class="fas fa-brain" aria-hidden="true"></i></div>
-                        <h3 data-i18n="skillCatAI">Inteligencia Artificial</h3>
-                        <div class="skill-list">
-                            <span class="skill-tag">Agentic AI</span>
-                            <span class="skill-tag">Copilot Studio</span>
-                            <span class="skill-tag">Copilot en Business Central</span>
-                            <span class="skill-tag">GitHub Copilot</span>
-                            <span class="skill-tag">Azure AI</span>
-                        </div>
-                    </div>
-                    <div class="skill-category reveal spotlight">
-                        <div class="skill-icon"><i class="fas fa-cube" aria-hidden="true"></i></div>
-                        <h3>Microsoft Dynamics 365</h3>
-                        <div class="skill-list">
-                            <span class="skill-tag">Business Central</span>
-                            <span class="skill-tag">Dynamics 365</span>
-                            <span class="skill-tag">Dynamics NAV</span>
-                            <span class="skill-tag">ERP Solutions</span>
-                            <span class="skill-tag">AL Language</span>
-                            <span class="skill-tag">C/AL</span>
-                        </div>
-                    </div>
-                    <div class="skill-category reveal spotlight">
-                        <div class="skill-icon"><i class="fas fa-bolt" aria-hidden="true"></i></div>
-                        <h3>Microsoft Power Platform</h3>
-                        <div class="skill-list">
-                            <span class="skill-tag">Power Apps</span>
-                            <span class="skill-tag">Power Automate</span>
-                            <span class="skill-tag">Power BI</span>
-                            <span class="skill-tag">Canvas Apps</span>
-                            <span class="skill-tag">Model-driven Apps</span>
-                            <span class="skill-tag">Dataverse</span>
-                        </div>
-                    </div>
-                    <div class="skill-category reveal spotlight">
-                        <div class="skill-icon"><i class="fab fa-microsoft" aria-hidden="true"></i></div>
-                        <h3>Microsoft 365 &amp; Modern Work</h3>
-                        <div class="skill-list">
-                            <span class="skill-tag">Microsoft 365 Admin</span>
-                            <span class="skill-tag">Microsoft Teams</span>
-                            <span class="skill-tag">Teams Administration</span>
-                            <span class="skill-tag">SharePoint</span>
-                            <span class="skill-tag">Exchange Online</span>
-                        </div>
-                    </div>
-                    <div class="skill-category reveal spotlight">
-                        <div class="skill-icon"><i class="fas fa-shield-halved" aria-hidden="true"></i></div>
-                        <h3>Seguridad &amp; Identidad</h3>
-                        <div class="skill-list">
-                            <span class="skill-tag">Microsoft Entra ID</span>
-                            <span class="skill-tag">Active Directory</span>
-                            <span class="skill-tag">Microsoft Defender XDR</span>
-                            <span class="skill-tag">Microsoft Purview</span>
-                            <span class="skill-tag">Security &amp; Compliance</span>
-                        </div>
-                    </div>
-                    <div class="skill-category reveal spotlight">
-                        <div class="skill-icon"><i class="fas fa-code" aria-hidden="true"></i></div>
-                        <h3>Desarrollo &amp; Herramientas</h3>
-                        <div class="skill-list">
-                            <span class="skill-tag">Visual Studio Code</span>
-                            <span class="skill-tag">SQL Server</span>
-                            <span class="skill-tag">Azure DevOps</span>
-                            <span class="skill-tag">Git</span>
-                            <span class="skill-tag">REST APIs</span>
-                        </div>
-                    </div>
-                    <div class="skill-category reveal spotlight">
-                        <div class="skill-icon"><i class="fas fa-compass-drafting" aria-hidden="true"></i></div>
-                        <h3>Consultoría</h3>
-                        <div class="skill-list">
-                            <span class="skill-tag">ERP Implementation</span>
-                            <span class="skill-tag">Business Process Analysis</span>
-                            <span class="skill-tag">Solution Architecture</span>
-                            <span class="skill-tag">Technical Consulting</span>
-                            <span class="skill-tag">Training &amp; Support</span>
-                        </div>
-                    </div>
-                </div>
+                <dl class="skill-rows">
+                    <div class="skill-row skill-ai"><dt data-i18n="skillCatAI">Inteligencia Artificial</dt><dd data-i18n="rowAI">Agentic AI, Copilot Studio, Copilot en Business Central, GitHub Copilot, Azure AI</dd></div>
+                    <div class="skill-row "><dt data-i18n="skillErp">ERP y desarrollo</dt><dd>Dynamics 365 Business Central, Dynamics NAV, AL, C/AL, SQL Server</dd></div>
+                    <div class="skill-row "><dt data-i18n="skillPP">Power Platform</dt><dd>Power Apps, Power Automate, Power BI, Dataverse</dd></div>
+                    <div class="skill-row "><dt data-i18n="skillInt">Integración y DevOps</dt><dd>APIs REST, Azure DevOps, Git, PowerShell</dd></div>
+                    <div class="skill-row "><dt data-i18n="skillM365">Microsoft 365 y seguridad</dt><dd>Microsoft 365, Teams, Entra ID, Defender XDR, Purview</dd></div>
+                </dl>
             </div>
         </section>
 
@@ -974,8 +923,7 @@
                 <div class="contact-content">
                     <div class="contact-info reveal">
                         <h3>¡Hablemos!</h3>
-                        <p>Estoy siempre abierto a nuevas oportunidades y proyectos relacionados con Microsoft Dynamics
-                            365 y Power Platform.</p>
+                        <p>Abierto a proyectos y oportunidades de IA aplicada al negocio, Business Central y Power Platform.</p>
                         <a class="contact-item" href="mailto:castordafonte@outlook.es">
                             <i class="fas fa-envelope" aria-hidden="true"></i>
                             <span class="contact-item-text">
@@ -1031,7 +979,7 @@
                         <span class="brand-mark" aria-hidden="true">CD</span>
                         <span class="brand-text">Castor <strong>Dafonte</strong></span>
                     </a>
-                    <span class="footer-tagline" data-i18n="footerTagline">Software Architect · Dynamics 365 Business Central &amp; Power Platform</span>
+                    <span class="footer-tagline" data-i18n="footerTagline">Software Architect en IA y Dynamics 365 Business Central</span>
                 </div>
                 <nav class="footer-nav" aria-label="Pie de página">
                     <a href="#ia" class="footer-link" data-i18n="navAI">IA</a>
@@ -1061,8 +1009,8 @@
 
     <!-- EmailJS SDK -->
     <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js" defer></script>
-    <script src="translations.js?v=20261228a" defer></script>
-    <script src="script.js?v=20261228a" defer></script>
+    <script src="translations.js?v=20261228b" defer></script>
+    <script src="script.js?v=20261228b" defer></script>
 </body>
 
 </html>

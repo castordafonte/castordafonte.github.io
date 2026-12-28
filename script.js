@@ -13,8 +13,7 @@
         const toggle = $('#theme-toggle');
         if (!toggle) return;
 
-        const systemDark = window.matchMedia('(prefers-color-scheme: dark)');
-        const current = () => document.documentElement.getAttribute('data-theme') || (systemDark.matches ? 'dark' : 'light');
+        const current = () => document.documentElement.getAttribute('data-theme') || 'dark';
 
         toggle.addEventListener('click', () => {
             const next = current() === 'dark' ? 'light' : 'dark';
@@ -130,34 +129,20 @@
         items.forEach(el => observer.observe(el));
     }
 
-    /* ---------- Contadores ---------- */
-    function animateCounter(el, target, duration = 1600) {
-        const start = performance.now();
-        const ease = t => 1 - Math.pow(1 - t, 3);
-        function frame(now) {
-            const p = Math.min((now - start) / duration, 1);
-            el.textContent = Math.round(ease(p) * target) + (p === 1 ? '+' : '');
-            if (p < 1) requestAnimationFrame(frame);
-        }
-        requestAnimationFrame(frame);
-    }
-
-    function initCounters() {
-        const numbers = $$('.stat-number');
-        if (!numbers.length) return;
-        if (prefersReducedMotion || !('IntersectionObserver' in window)) {
-            numbers.forEach(n => { n.textContent = (n.dataset.target || n.textContent) + '+'; });
-            return;
-        }
-        const observer = new IntersectionObserver((entries) => {
-            entries.forEach(entry => {
-                if (!entry.isIntersecting) return;
-                const el = entry.target;
-                animateCounter(el, parseInt(el.dataset.target || el.textContent, 10));
-                observer.unobserve(el);
-            });
-        }, { threshold: 0.6 });
-        numbers.forEach(n => observer.observe(n));
+    /* ---------- Capturas de proyecto: generar, importar, resultado ---------- */
+    function initShowcases() {
+        $$('.showcase-media').forEach(media => {
+            const img = $('.showcase-shot', media);
+            const tabs = $$('.shot-tab', media);
+            tabs.forEach(tab => tab.addEventListener('click', () => {
+                img.src = tab.dataset.src;
+                img.alt = tab.textContent;
+                tabs.forEach(t => {
+                    t.classList.toggle('active', t === tab);
+                    t.setAttribute('aria-pressed', String(t === tab));
+                });
+            }));
+        });
     }
 
     /* ---------- Inclinación 3D del letrero ---------- */
@@ -285,7 +270,7 @@
         initMobileMenu();
         initActiveNav();
         initReveal();
-        initCounters();
+        initShowcases();
         initTilt();
         initSpotlight();
         initCertCounts();

@@ -2200,3 +2200,64 @@ a.contact-item:hover {
 #proyectos .project-grid, .projects-page .project-grid { max-width: none; margin-inline: 0; }
 .hero-subtitle, .section-title, .product h1, .product h2 { text-wrap: balance; }
 .manual a { color: var(--brand); text-decoration: underline; text-underline-offset: 3px; }
+
+/* ==========================================================================
+   Segunda ronda: proyectos, certificaciones, neón
+   ========================================================================== */
+.showcases { display: grid; gap: clamp(4rem, 8vw, 6.5rem); }
+.showcase-text { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); gap: 0.8rem 3rem; align-items: start; margin-bottom: 1.6rem; }
+.showcase-text h2, .showcase-text h3 { grid-row: span 3; font-family: var(--font-display); font-size: clamp(2rem, 4vw, 3rem); line-height: 1.05; letter-spacing: -0.02em; }
+.showcase-text .title-sub { margin-top: 0.5rem; font-size: 1.15rem; letter-spacing: 0; }
+.showcase-text > * { grid-column: 2; }
+.showcase-text h2, .showcase-text h3 { grid-column: 1; grid-row-start: 1; }
+.showcase-text p { color: var(--text-2); font-size: 1.05rem; }
+.showcase-media { margin: 0; }
+.shot-tabs { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 0.9rem; }
+.shot-tab { font: inherit; font-weight: 600; font-size: 0.92rem; padding: 0.55rem 1rem; border-radius: 999px; border: 1px solid var(--border-strong); background: transparent; color: var(--text-2); cursor: pointer; }
+.shot-tab.active { border-color: var(--accent); color: var(--text); background: var(--accent-soft); box-shadow: 0 0 18px rgba(255, 140, 42, 0.35); }
+.showcase-shot { display: block; width: 100%; height: auto; aspect-ratio: 1528 / 698; border-radius: var(--radius); border: 1px solid rgba(255, 157, 77, 0.4); box-shadow: 0 30px 80px rgba(0, 0, 0, 0.4), 0 0 60px rgba(255, 140, 42, 0.16); }
+@media (max-width: 760px) {
+    .showcase-text { grid-template-columns: 1fr; }
+    .showcase-text > * { grid-column: 1; }
+    .showcase-text h2, .showcase-text h3 { grid-row: auto; }
+}
+
+/* Certificaciones: ocho destacadas y el resto plegado */
+.top-certs { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(250px, 100%), 1fr)); gap: 0 2rem; list-style: none; margin-bottom: 2rem; }
+.top-cert a { display: flex; flex-direction: column; gap: 0.2rem; height: 100%; padding: 1.1rem 0 1.1rem 1rem; border-left: 3px solid var(--brand); }
+.top-cert { padding: 0.6rem 0; }
+.top-cert-ai a { border-left-color: var(--accent); }
+.top-cert strong { font-family: var(--font-display); font-size: 1.05rem; line-height: 1.3; }
+.top-cert span { color: var(--text-2); font-size: 0.85rem; }
+.top-cert a:hover strong { text-decoration: underline; text-underline-offset: 3px; }
+.all-certs > summary { display: inline-flex; list-style: none; cursor: pointer; }
+.all-certs > summary::-webkit-details-marker { display: none; }
+.all-certs[open] > summary { margin-bottom: 2rem; }
+
+/* Habilidades en filas */
+.skill-row { display: grid; grid-template-columns: minmax(0, 260px) minmax(0, 1fr); gap: 0.4rem 2rem; padding: 1.1rem 0; border-top: 1px solid var(--border-strong); }
+.skill-row dt { font-family: var(--font-display); font-weight: 800; font-size: 1.1rem; }
+.skill-row dd { color: var(--text-2); }
+.skill-row.skill-ai { border-top: 2px solid var(--accent); }
+.skill-row.skill-ai dt { color: var(--accent); }
+@media (max-width: 640px) { .skill-row { grid-template-columns: 1fr; } }
+
+/* Sobre mí sin contadores */
+#sobre-mi .about-content { grid-template-columns: 1fr; }
+#sobre-mi .about-text { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.2rem 3rem; align-items: start; }
+#sobre-mi .about-highlights { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 0.8rem; }
+@media (max-width: 760px) { #sobre-mi .about-text { grid-template-columns: 1fr; } }
+
+/* Experiencia y educación sin caja */
+#experiencia .timeline-content, #educacion .education-item { background: none; border-color: transparent; box-shadow: none; -webkit-backdrop-filter: none; backdrop-filter: none; }
+#experiencia .timeline-content { padding-block: 0 1rem; }
+
+/* El neón recorre la página */
+.section-title::after { content: ''; display: block; width: 3.5rem; height: 4px; margin-top: 0.7rem; border-radius: 4px; background: #ffd2a6; box-shadow: 0 0 8px #ff8c2a, 0 0 22px rgba(255, 120, 20, 0.8); }
+#ia { background: radial-gradient(60% 70% at 85% 30%, rgba(255, 140, 42, 0.13), transparent 70%); }
+#experiencia .timeline-item:first-child::before { border-color: var(--accent); box-shadow: 0 0 14px rgba(255, 140, 42, 0.9); }
+#contacto { background-image: radial-gradient(50% 70% at 10% 100%, rgba(255, 140, 42, 0.22), transparent 70%); }
+#experiencia .timeline { margin-inline: 0; max-width: 900px; }
+#educacion .education-grid { margin-inline: 0; max-width: none; justify-content: start; }
+#educacion .education-item { text-align: left; align-items: flex-start; padding-inline: 0; }
+#educacion .education-icon { margin-inline: 0; }

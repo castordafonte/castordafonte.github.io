@@ -116,8 +116,10 @@ for (const [es, en] of Object.entries(EN)) {
     '.mobile-menu-toggle': ['aria-label', 'Open menu'], '#scroll-to-top': ['aria-label', 'Back to top'], '.hero-badges': ['aria-label', 'Summary']
   };
   for (const [sel, [attr, v]] of Object.entries(labels)) doc.querySelectorAll(sel).forEach(el => el.setAttribute(attr, v));
-  doc.querySelectorAll('.project-shot').forEach(i => i.setAttribute('alt', `${i.dataset.shot} screenshot in Business Central`));
-  doc.querySelectorAll('.skill-tag').forEach(el => { if (el.textContent === 'Copilot en Business Central') el.textContent = 'Copilot in Business Central'; });
+  doc.querySelectorAll('.showcase').forEach(c => {
+    const tabs = c.querySelectorAll('.shot-tab');
+    c.querySelector('.showcase-shot').setAttribute('alt', tabs[0].textContent.replace(/^\d\. /, '') + ' - ' + c.id.replace('-card', ''));
+  });
 
   const alt = { es: urlOf(es), en: urlOf(en), url: urlOf(en) };
   if (projects[name]) {
@@ -141,7 +143,7 @@ for (const [es, en] of Object.entries(EN)) {
 
   // Desde /en/ las rutas relativas cuelgan de la raíz
   const map = f => (EN[f] ? '/' + EN[f].replace(/index\.html$/, '') : '/' + f);
-  for (const attr of ['href', 'src']) {
+  for (const attr of ['href', 'src', 'data-src']) {
     doc.querySelectorAll(`[${attr}]`).forEach(el => {
       const v = el.getAttribute(attr);
       if (/^(https?:|mailto:|tel:|#|\/|data:)/.test(v)) return;

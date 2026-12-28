@@ -1,4 +1,4 @@
-<!DOCTYPE html><html lang="en"><head>
+<!DOCTYPE html><html lang="en" data-theme="dark"><head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 
@@ -7,9 +7,8 @@
     <meta name="description" content="Waypoint (no-code setup wizards) and Showroom (AI demo data): free AL extensions for Dynamics 365 Business Central.">
     <meta name="author" content="Castor Dafonte">
     <meta name="robots" content="index, follow">
-    <meta name="theme-color" content="#f6f8fb" media="(prefers-color-scheme: light)">
-    <meta name="theme-color" content="#0b1120" media="(prefers-color-scheme: dark)">
-    <meta name="color-scheme" content="light dark">
+    <meta name="theme-color" content="#0b1120">
+    <meta name="color-scheme" content="dark light">
 
     <!-- Google Search Console Verification -->
     <meta name="google-site-verification" content="Y0vDOIiHMZx0ZpnEfw2BaxDUkBju8koKyHHLoNokgQc">
@@ -89,7 +88,7 @@
         })();
     </script>
 
-    <link rel="stylesheet" href="/styles.css?v=20261228a">
+    <link rel="stylesheet" href="/styles.css?v=20261228b">
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet" media="print" onload="this.media='all'">
     <noscript><link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet"></noscript>
 </head>
@@ -147,30 +146,48 @@
                                         <h1 class="section-title" data-i18n="prTitle">My projects</h1>
                 </div>
                 <p class="section-lead" data-i18n="prLead">Tools I build to get rid of repetitive work in Business Central projects.</p>
-                <div class="project-grid">
-                    <article class="project-card reveal spotlight" id="waypoint-card">
-                        <img class="project-shot" src="/assets/images/projects/waypoint/portada.jpg" data-shot="waypoint" alt="waypoint screenshot in Business Central" width="900" height="384" loading="lazy">
-                        <div class="project-icon"><i class="fas fa-route" aria-hidden="true"></i></div>
-                        <h2><a href="/en/waypoint.html" class="card-link">Waypoint</a><span class="title-sub" data-i18n="wpSub">Configurable Wizard for BC</span></h2>
-                        <p data-i18n="wpDesc">No-code setup wizards for Business Central. At its core: your AI assistant reads the source code of an extension, writes the wizard and you import it into Business Central.</p>
-                        <ul class="project-tags"><li>AL</li><li>BC 28</li><li>Assisted Setup</li><li>MIT</li></ul>
-                        <div class="project-actions">
-                            <a href="/manual-waypoint-en.html" data-manual="waypoint" class="btn btn-outline"><i class="fas fa-book" aria-hidden="true"></i> <span data-i18n="prManual">User guide</span></a>
-                            <a href="https://github.com/castordafonte/bc-waypoint" target="_blank" rel="noopener" class="btn btn-outline"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a>
-                            <a href="/assets/downloads/Waypoint_28.0.8.0.app" download="" class="btn btn-primary"><i class="fas fa-download" aria-hidden="true"></i> <span data-i18n="prDownloadApp">Download .app</span></a>
+                <div class="showcases">
+                    <article class="showcase reveal" id="waypoint-card">
+                        <div class="showcase-text">
+                            <h2><a href="/en/waypoint.html" class="card-link">Waypoint</a><span class="title-sub" data-i18n="wpSub">Configurable Wizard for BC</span></h2>
+                            <p data-i18n="wpDesc">No-code setup wizards for Business Central. At its core: your AI assistant reads the source code of an extension, writes the wizard and you import it into Business Central.</p>
+                            <ul class="project-tags"><li>AL</li><li>BC 28</li><li>Assisted Setup</li><li>MIT</li></ul>
+                            <div class="project-actions">
+                                <a href="/en/waypoint.html" class="btn btn-primary" data-i18n="prMore">View project</a>
+                                <a href="/manual-waypoint-en.html" data-manual="waypoint" class="btn btn-outline" data-i18n="prManual">User guide</a>
+                                <a href="https://github.com/castordafonte/bc-waypoint" target="_blank" rel="noopener" class="btn btn-outline"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a>
+                                <a href="/assets/downloads/Waypoint_28.0.8.0.app" download="" class="btn btn-outline" data-i18n="prDownloadApp">Download .app</a>
+                            </div>
                         </div>
+                        <figure class="showcase-media">
+                            <div class="shot-tabs" role="group" aria-label="Waypoint">
+                                <button type="button" class="shot-tab active" aria-pressed="true" data-src="/assets/images/projects/waypoint/ai.jpg" data-alt-key="tabGenerate" data-alt="Generar un asistente con IA" data-i18n="tabGenerate">1. Generate with AI</button>
+                                <button type="button" class="shot-tab" aria-pressed="false" data-src="/assets/images/projects/waypoint/imported.jpg" data-alt-key="tabImport" data-alt="Asistente importado" data-i18n="tabImport">2. Import</button>
+                                <button type="button" class="shot-tab" aria-pressed="false" data-src="/assets/images/projects/waypoint/setup-pending.jpg" data-alt-key="tabRun" data-alt="Asistente en ejecución" data-i18n="tabRun">3. Run</button>
+                            </div>
+                            <img class="showcase-shot" src="/assets/images/projects/waypoint/ai.jpg" alt="Generate with AI - waypoint" width="1528" height="698" loading="lazy">
+                        </figure>
                     </article>
-                    <article class="project-card reveal spotlight" id="showroom-card">
-                        <img class="project-shot" src="/assets/images/projects/showroom/portada.jpg" data-shot="showroom" alt="showroom screenshot in Business Central" width="900" height="384" loading="lazy">
-                        <div class="project-icon"><i class="fas fa-database" aria-hidden="true"></i></div>
-                        <h2><a href="/en/showroom.html" class="card-link">Showroom</a><span class="title-sub" data-i18n="srSub">Demo Data Generator for BC</span></h2>
-                        <p data-i18n="srDesc">Demo data for any Business Central extension. At its core: your AI assistant reads the source code, writes data that makes sense for the business and you import it.</p>
-                        <ul class="project-tags"><li>AL</li><li>BC 28</li><li>Demo data</li><li>IA</li><li>MIT</li></ul>
-                        <div class="project-actions">
-                            <a href="/manual-showroom-en.html" data-manual="showroom" class="btn btn-outline"><i class="fas fa-book" aria-hidden="true"></i> <span data-i18n="prManual">User guide</span></a>
-                            <a href="https://github.com/castordafonte/bc-showroom" target="_blank" rel="noopener" class="btn btn-outline"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a>
-                            <a href="/assets/downloads/Showroom_28.0.11.0.app" download="" class="btn btn-primary"><i class="fas fa-download" aria-hidden="true"></i> <span data-i18n="prDownloadApp">Download .app</span></a>
+                    <article class="showcase reveal" id="showroom-card">
+                        <div class="showcase-text">
+                            <h2><a href="/en/showroom.html" class="card-link">Showroom</a><span class="title-sub" data-i18n="srSub">Demo Data Generator for BC</span></h2>
+                            <p data-i18n="srDesc">Demo data for any Business Central extension. At its core: your AI assistant reads the source code, writes data that makes sense for the business and you import it.</p>
+                            <ul class="project-tags"><li>AL</li><li>BC 28</li><li data-i18n="tagDemo">Demo data</li><li data-i18n="navAI">AI</li><li>MIT</li></ul>
+                            <div class="project-actions">
+                                <a href="/en/showroom.html" class="btn btn-primary" data-i18n="prMore">View project</a>
+                                <a href="/manual-showroom-en.html" data-manual="showroom" class="btn btn-outline" data-i18n="prManual">User guide</a>
+                                <a href="https://github.com/castordafonte/bc-showroom" target="_blank" rel="noopener" class="btn btn-outline"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a>
+                                <a href="/assets/downloads/Showroom_28.0.11.0.app" download="" class="btn btn-outline" data-i18n="prDownloadApp">Download .app</a>
+                            </div>
                         </div>
+                        <figure class="showcase-media">
+                            <div class="shot-tabs" role="group" aria-label="Showroom">
+                                <button type="button" class="shot-tab active" aria-pressed="true" data-src="/assets/images/projects/showroom/ai.jpg" data-alt-key="tabGenerate" data-alt="Generar datos con IA" data-i18n="tabGenerate">1. Generate with AI</button>
+                                <button type="button" class="shot-tab" aria-pressed="false" data-src="/assets/images/projects/showroom/result.jpg" data-alt-key="tabImport" data-alt="Registros insertados" data-i18n="tabImport">2. Import</button>
+                                <button type="button" class="shot-tab" aria-pressed="false" data-src="/assets/images/projects/showroom/equipment.jpg" data-alt-key="tabData" data-alt="Maquinaria creada en Business Central" data-i18n="tabData">3. Data in BC</button>
+                            </div>
+                            <img class="showcase-shot" src="/assets/images/projects/showroom/ai.jpg" alt="Generate with AI - showroom" width="1528" height="698" loading="lazy">
+                        </figure>
                     </article>
                 </div>
             </div>
@@ -186,7 +203,7 @@
                         <span class="brand-mark" aria-hidden="true">CD</span>
                         <span class="brand-text">Castor <strong>Dafonte</strong></span>
                     </a>
-                    <span class="footer-tagline" data-i18n="footerTagline">Software Architect · Dynamics 365 Business Central &amp; Power Platform</span>
+                    <span class="footer-tagline" data-i18n="footerTagline">AI and Dynamics 365 Business Central Software Architect</span>
                 </div>
                 <nav class="footer-nav" aria-label="Footer">
                     <a href="/en/#ia" class="footer-link" data-i18n="navAI">AI</a>
@@ -214,8 +231,8 @@
         <i class="fas fa-arrow-up" aria-hidden="true"></i>
     </button>
 
-    <script src="/translations.js?v=20261228a" defer=""></script>
-    <script src="/script.js?v=20261228a" defer=""></script>
+    <script src="/translations.js?v=20261228b" defer=""></script>
+    <script src="/script.js?v=20261228b" defer=""></script>
 
 
 

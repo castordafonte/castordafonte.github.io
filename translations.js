@@ -1,6 +1,18 @@
 // Translations for the website
 const translations = {
     es: {
+        tabGenerate: "1. Generar con IA",
+        tabImport: "2. Importar",
+        tabRun: "3. Ejecutar",
+        tabData: "3. Datos en BC",
+        tagDemo: "Datos de demo",
+        prMore: "Ver el proyecto",
+        certAll: "Ver todas las certificaciones",
+        skillErp: "ERP y desarrollo",
+        skillPP: "Power Platform",
+        skillInt: "Integración y DevOps",
+        skillM365: "Microsoft 365 y seguridad",
+        rowAI: "Agentic AI, Copilot Studio, Copilot en Business Central, GitHub Copilot, Azure AI",
         navAI: "IA",
         chipAgents: "Agentes de IA",
         chipGenAI: "IA generativa",
@@ -90,11 +102,11 @@ const translations = {
         // Certifications Section
         certificationsTitle: "Certificaciones Microsoft",
         certificationsSubtitle: "Haz clic en cada certificación para ver la verificación oficial de Microsoft Learn",
-        certLevelAIBusiness: "AI Expert",
-        certLevelExpert: "Expert Level",
-        certLevelAssociate: "Associate Level",
-        certLevelFundamentals: "Fundamentals",
-        certLevelOther: "Otras Certificaciones",
+        certLevelAIBusiness: "IA y Copilot",
+        certLevelExpert: "Experto",
+        certLevelAssociate: "Asociado",
+        certLevelFundamentals: "Fundamentos",
+        certLevelOther: "Otras certificaciones",
         certVerifyLink: "Verificar certificación",
         certInfoLink: "Información del examen",
 
@@ -172,7 +184,7 @@ const translations = {
         // Contact Section
         contactTitle: "Contacto",
         contactSubtitle: "¡Hablemos!",
-        contactText: "Estoy siempre abierto a nuevas oportunidades y proyectos relacionados con Microsoft Dynamics 365 y Power Platform.",
+        contactText: "Abierto a proyectos y oportunidades de IA aplicada al negocio, Business Central y Power Platform.",
         contactFormName: "Tu nombre",
         contactFormEmail: "Tu email",
         contactFormSubject: "Asunto",
@@ -209,10 +221,22 @@ const translations = {
         formSending: "Enviando…",
         formSuccess: "✓ Mensaje enviado correctamente. ¡Gracias por contactar!",
         formError: "✗ Error al enviar el mensaje. Por favor, inténtalo de nuevo o escríbeme a castordafonte@outlook.es",
-        footerTagline: "Software Architect · Dynamics 365 Business Central & Power Platform",
+        footerTagline: "Software Architect en IA y Dynamics 365 Business Central",
         footerMade: "Hecho en Vigo con HTML, CSS y JavaScript"
     },
     en: {
+        tabGenerate: "1. Generate with AI",
+        tabImport: "2. Import",
+        tabRun: "3. Run",
+        tabData: "3. Data in BC",
+        tagDemo: "Demo data",
+        prMore: "View project",
+        certAll: "View all certifications",
+        skillErp: "ERP and development",
+        skillPP: "Power Platform",
+        skillInt: "Integration and DevOps",
+        skillM365: "Microsoft 365 and security",
+        rowAI: "Agentic AI, Copilot Studio, Copilot in Business Central, GitHub Copilot, Azure AI",
         navAI: "AI",
         chipAgents: "AI agents",
         chipGenAI: "Generative AI",
@@ -302,7 +326,7 @@ const translations = {
         // Certifications Section
         certificationsTitle: "Microsoft Certifications",
         certificationsSubtitle: "Click on each certification to see the official Microsoft Learn verification",
-        certLevelAIBusiness: "AI Expert",
+        certLevelAIBusiness: "AI and Copilot",
         certLevelExpert: "Expert Level",
         certLevelAssociate: "Associate Level",
         certLevelFundamentals: "Fundamentals",
@@ -385,7 +409,7 @@ const translations = {
         // Contact Section
         contactTitle: "Contact",
         contactSubtitle: "Let's Talk!",
-        contactText: "I'm always open to new opportunities and projects related to Microsoft Dynamics 365 and Power Platform.",
+        contactText: "Open to projects and opportunities in applied AI, Business Central and Power Platform.",
         contactFormName: "Your name",
         contactFormEmail: "Your email",
         contactFormSubject: "Subject",
@@ -422,7 +446,7 @@ const translations = {
         formSending: "Sending…",
         formSuccess: "✓ Message sent successfully. Thanks for reaching out!",
         formError: "✗ Error sending the message. Please try again or email me at castordafonte@outlook.es",
-        footerTagline: "Software Architect · Dynamics 365 Business Central & Power Platform",
+        footerTagline: "AI and Dynamics 365 Business Central Software Architect",
         footerMade: "Made in Vigo with HTML, CSS and JavaScript"
     }
 };
@@ -477,10 +501,11 @@ function updatePageContent() {
         link.href = `manual-${link.dataset.manual}${currentLang === 'en' ? '-en' : ''}.html`;
     });
 
-    // Las capturas de las tarjetas van en el idioma de la página
-    document.querySelectorAll('img[data-shot]').forEach(img => {
-        img.src = `assets/images/projects/${img.dataset.shot}/${currentLang === 'en' ? '' : 'es/'}portada.jpg`;
-    });
+    // Las capturas van en el idioma de la página
+    if (currentLang === 'en') {
+        document.querySelectorAll('.showcase-shot').forEach(img => { img.src = img.getAttribute('src').replace('/es/', '/'); });
+        document.querySelectorAll('.shot-tab').forEach(tab => { tab.dataset.src = tab.dataset.src.replace('/es/', '/'); });
+    }
 
     // El resto son textos propios de la portada
     if (document.body.dataset.page) return; // proyectos y páginas de proyecto
@@ -500,10 +525,6 @@ function updatePageContent() {
     const aboutTexts = document.querySelectorAll('#sobre-mi .about-text p');
     aboutTexts[0].textContent = t.aboutText1;
     aboutTexts[1].textContent = t.aboutText2;
-    document.querySelectorAll('.stat-label')[0].textContent = t.aboutStatYears;
-    document.querySelectorAll('.stat-label')[1].textContent = t.aboutStatCerts;
-    document.querySelectorAll('.stat-label')[2].textContent = t.aboutStatPlatforms;
-
     // Experience
     document.querySelector('#experiencia .section-title').textContent = t.experienceTitle;
     const timelineItems = document.querySelectorAll('.timeline-item');
@@ -563,10 +584,10 @@ function updatePageContent() {
     // Certification cards (orden del HTML: Expert, AI Expert, Associate, Fundamentals, Otras)
     const certKeys = [
         'PPSolutionArchitect', 'M365Admin', 'AgenticAIArchitect',
-        'AIBusiness', 'TransformAIBC', 'AzureMigrate', 'AITransformationLeader', 'AppliedCopilotStudio', 'AppliedGitHubCopilotDev', 'GitHubCopilot', 'GitHubFoundations',
+        'AIBusiness', 'TransformAIBC', 'AITransformationLeader', 'AppliedCopilotStudio', 'AppliedGitHubCopilotDev', 'GitHubCopilot',
         'D365BC', 'D365BCDev', 'PPDeveloper', 'PPFunctional', 'PPAppMaker', 'M365Teams',
         'AzureAI', 'AzureData', 'Azure', 'PPFund', 'D365Fund', 'Security',
-        'MS100', 'MS101', 'AppliedCanvasApps', 'AppliedPowerAutomate', 'AppliedAD'
+        'AzureMigrate', 'GitHubFoundations', 'MS100', 'MS101', 'AppliedCanvasApps', 'AppliedPowerAutomate', 'AppliedAD'
     ];
     const certCards = document.querySelectorAll('.cert-card h4');
     const certSkills = document.querySelectorAll('.cert-skills');
@@ -586,16 +607,6 @@ function updatePageContent() {
     if (allParagraphs.length >= 2) {
         allParagraphs[1].textContent = t.certOtherSubtitle;
     }
-
-    // Skills
-    document.querySelector('#habilidades .section-title').textContent = t.skillsTitle;
-    const skillCategories = document.querySelectorAll('.skill-category:not(.skill-ai) h3');
-    skillCategories[0].textContent = t.skillCat1;
-    skillCategories[1].textContent = t.skillCat2;
-    skillCategories[2].textContent = t.skillCat3;
-    skillCategories[3].textContent = t.skillCat4;
-    skillCategories[4].textContent = t.skillCat5;
-    skillCategories[5].textContent = t.skillCat6;
 
     // Contact
     document.querySelector('#contacto .section-title').textContent = t.contactTitle;
