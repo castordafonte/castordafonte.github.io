@@ -64,7 +64,8 @@
             toggle.classList.toggle('active', open);
             links.classList.toggle('active', open);
             toggle.setAttribute('aria-expanded', String(open));
-            toggle.setAttribute('aria-label', open ? 'Cerrar menú' : 'Abrir menú');
+            const en = document.documentElement.lang === 'en';
+            toggle.setAttribute('aria-label', open ? (en ? 'Close menu' : 'Cerrar menú') : (en ? 'Open menu' : 'Abrir menú'));
         };
 
         toggle.addEventListener('click', () => setOpen(!links.classList.contains('active')));
@@ -86,7 +87,7 @@
         const links = $$('.nav-link');
         if (!sections.length || !('IntersectionObserver' in window)) return;
 
-        const byId = new Map(links.map(l => [l.getAttribute('href').slice(1), l]));
+        const byId = new Map(links.map(l => [l.hash.slice(1), l]));
         const observer = new IntersectionObserver((entries) => {
             entries.forEach(entry => {
                 if (!entry.isIntersecting) return;
@@ -159,29 +160,6 @@
         numbers.forEach(n => observer.observe(n));
     }
 
-    /* ---------- Texto rotatorio del hero ---------- */
-    function initTyped() {
-        const el = $('#typed');
-        if (!el) return;
-        const words = ['Business Central', 'Power Platform', 'Copilot Studio', 'Azure DevOps', 'Agentic AI'];
-        if (prefersReducedMotion) {
-            el.textContent = words[0];
-            return;
-        }
-        let wordIdx = 0, charIdx = 0, deleting = false;
-
-        function tick() {
-            const word = words[wordIdx];
-            charIdx += deleting ? -1 : 1;
-            el.textContent = word.slice(0, charIdx);
-            let delay = deleting ? 45 : 85;
-            if (!deleting && charIdx === word.length) { delay = 1900; deleting = true; }
-            else if (deleting && charIdx === 0) { deleting = false; wordIdx = (wordIdx + 1) % words.length; delay = 350; }
-            setTimeout(tick, delay);
-        }
-        setTimeout(tick, 900);
-    }
-
     /* ---------- Inclinación 3D del letrero ---------- */
     function initTilt() {
         const board = $('#sign-board');
@@ -205,7 +183,7 @@
             board.style.setProperty('--rx', `${-y * 22}deg`);
             board.style.setProperty('--sc', '1.03');
             chips.forEach((ch, i) => {
-                const depth = 14 + i * 6;
+                const depth = 10 + (i % 5) * 7;
                 ch.style.setProperty('--px', `${-x * depth}px`);
                 ch.style.setProperty('--py', `${-y * depth}px`);
             });
@@ -308,7 +286,6 @@
         initActiveNav();
         initReveal();
         initCounters();
-        initTyped();
         initTilt();
         initSpotlight();
         initCertCounts();

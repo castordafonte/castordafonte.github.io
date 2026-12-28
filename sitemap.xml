@@ -1,9 +1,87 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://castordafonte.github.io/</loc>
-    <lastmod>2026-10-17</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>1.0</priority>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://castordafonte.github.io/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://castordafonte.github.io/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://castordafonte.github.io/en/"/>
+  </url>
+  <url>
+    <loc>https://castordafonte.github.io/en/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://castordafonte.github.io/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://castordafonte.github.io/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://castordafonte.github.io/en/"/>
+  </url>
+  <url>
+    <loc>https://castordafonte.github.io/proyectos.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://castordafonte.github.io/proyectos.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://castordafonte.github.io/en/projects.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://castordafonte.github.io/en/projects.html"/>
+  </url>
+  <url>
+    <loc>https://castordafonte.github.io/en/projects.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://castordafonte.github.io/proyectos.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://castordafonte.github.io/en/projects.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://castordafonte.github.io/en/projects.html"/>
+  </url>
+  <url>
+    <loc>https://castordafonte.github.io/waypoint.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://castordafonte.github.io/waypoint.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://castordafonte.github.io/en/waypoint.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://castordafonte.github.io/en/waypoint.html"/>
+  </url>
+  <url>
+    <loc>https://castordafonte.github.io/en/waypoint.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://castordafonte.github.io/waypoint.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://castordafonte.github.io/en/waypoint.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://castordafonte.github.io/en/waypoint.html"/>
+  </url>
+  <url>
+    <loc>https://castordafonte.github.io/showroom.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://castordafonte.github.io/showroom.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://castordafonte.github.io/en/showroom.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://castordafonte.github.io/en/showroom.html"/>
+  </url>
+  <url>
+    <loc>https://castordafonte.github.io/en/showroom.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://castordafonte.github.io/showroom.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://castordafonte.github.io/en/showroom.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://castordafonte.github.io/en/showroom.html"/>
+  </url>
+  <url>
+    <loc>https://castordafonte.github.io/manual-waypoint.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://castordafonte.github.io/manual-waypoint.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://castordafonte.github.io/manual-waypoint-en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://castordafonte.github.io/manual-waypoint-en.html"/>
+  </url>
+  <url>
+    <loc>https://castordafonte.github.io/manual-waypoint-en.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://castordafonte.github.io/manual-waypoint.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://castordafonte.github.io/manual-waypoint-en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://castordafonte.github.io/manual-waypoint-en.html"/>
+  </url>
+  <url>
+    <loc>https://castordafonte.github.io/manual-showroom.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://castordafonte.github.io/manual-showroom.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://castordafonte.github.io/manual-showroom-en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://castordafonte.github.io/manual-showroom-en.html"/>
+  </url>
+  <url>
+    <loc>https://castordafonte.github.io/manual-showroom-en.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://castordafonte.github.io/manual-showroom.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://castordafonte.github.io/manual-showroom-en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://castordafonte.github.io/manual-showroom-en.html"/>
   </url>
 </urlset>

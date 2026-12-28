@@ -5,7 +5,8 @@
   "main": "index.html",
   "scripts": {
     "start": "python -m http.server 8000",
-    "dev": "python -m http.server 8000"
+    "dev": "python -m http.server 8000",
+    "build": "node tools/build.js"
   },
   "repository": {
     "type": "git",
@@ -24,5 +25,8 @@
   ],
   "author": "Castor Dafonte",
   "license": "MIT",
+  "devDependencies": {
+    "jsdom": "^26.0.0"
+  },
   "homepage": "https://castordafonte.github.io/"
 }

@@ -1,6 +1,19 @@
 // Translations for the website
 const translations = {
     es: {
+        navAI: "IA",
+        chipAgents: "Agentes de IA",
+        chipGenAI: "IA generativa",
+        aiTitle: "IA aplicada al ERP",
+        aiLead: "No me quedo en la demo: llevo la IA a procesos reales de negocio, con Business Central como fuente de datos.",
+        ai1Title: "Agentes con Copilot Studio en producción",
+        ai1Text: "Agentes conectados a los procesos de la empresa, con integraciones REST y despliegue controlado desde Azure DevOps.",
+        ai2Title: "Copilot e IA dentro de Business Central",
+        ai2Text: "Arquitectura de soluciones donde la IA trabaja sobre el ERP: funciones de Copilot, automatización de procesos y extensiones AL que la soportan.",
+        ai3Title: "Desarrollo AL asistido por IA",
+        ai3Text: "En mis proyectos Waypoint y Showroom, el asistente de programación lee el código de una extensión y genera la configuración o los datos de demo que se importan en Business Central.",
+        aiCredsTitle: "Certificaciones de IA verificables",
+        skillCatAI: "Inteligencia Artificial",
         prManual: 'Manual de uso',
         navProjects: 'Proyectos',
         prEyebrow: 'Open source',
@@ -8,16 +21,15 @@ const translations = {
         prLead: 'Herramientas que construyo para quitarme trabajo repetitivo en proyectos de Business Central.',
         prSeeAll: 'Ver proyectos',
         prDownloadApp: 'Descargar .app',
-        prMetaTitle: 'Proyectos | Castor Dafonte',
-        prMetaDescription: 'Proyectos propios de Castor Dafonte: extensiones y herramientas para Dynamics 365 Business Central.',
+        prMetaTitle: "Proyectos open source para Business Central | Castor Dafonte",
+        prMetaDescription: "Waypoint (asistentes de configuración sin código) y Showroom (datos de demo con IA): extensiones AL gratuitas para Dynamics 365 Business Central.",
         wpSub: 'Asistentes configurables para BC',
         srSub: 'Generador de datos de demo para BC',
         wpDesc: 'Asistentes de configuración para Business Central sin código. Lo principal: tu asistente de IA lee el código de una extensión, escribe el asistente y lo importas en Business Central.',
         srDesc: 'Datos de demo para cualquier extensión de Business Central. Lo principal: tu asistente de IA lee el código, escribe datos con sentido para el negocio y los importas.',
         // Meta tags
-        metaTitle: "Castor Dafonte | Software Architect | Dynamics 365 Business Central & Power Platform",
-        metaDescription: "Software Architect en Dynamics 365 Business Central y Power Platform. Más de 8 años diseñando, integrando y desplegando soluciones Microsoft.",
-        metaKeywords: "Castor Dafonte, Microsoft Dynamics 365, Business Central, Power Platform, Dynamics NAV, consultor ERP, Microsoft 365, Power Apps, Power Automate, Power BI, certificaciones Microsoft, AI Transformation Leader, Agentic AI Business Solutions Architect, IA generativa, Agentic AI, Power Platform Solution Architect, Power Platform Developer, Power Platform Functional Consultant, Power Platform App Maker, Microsoft 365 Administrator Expert, Teams Administrator, Dynamics 365 Business Central Functional Consultant, Microsoft Certified Expert, Microsoft Certified Associate, certificado Microsoft España, MS-100, MS-101, Microsoft 365 Identity and Services, Microsoft 365 Mobility and Security, exámenes Microsoft aprobados",
+        metaTitle: "Castor Dafonte · Software Architect en IA y Business Central",
+        metaDescription: "Software Architect especializado en IA y Dynamics 365 Business Central: agentes con Copilot Studio, Power Platform y proyectos open source en AL.",
 
         // Navigation
         navHome: "Inicio",
@@ -30,8 +42,8 @@ const translations = {
 
         // Hero Section
         heroTitle: "Castor Dafonte",
-        heroSubtitle: "Software Architect | Dynamics 365 Business Central & Power Platform",
-        heroDescription: "Software Architect especializado en Dynamics 365 Business Central, Power Platform e Inteligencia Artificial. Más de 8 años diseñando soluciones empresariales Microsoft.",
+        heroSubtitle: "Software Architect en IA y Dynamics 365 Business Central",
+        heroDescription: "Diseño agentes y soluciones de IA sobre el ERP: Copilot Studio, Business Central y Power Platform. Más de 8 años llevando soluciones Microsoft a producción.",
         heroButtonContact: "Contactar",
 
         // About Section
@@ -53,14 +65,14 @@ const translations = {
         exp1Bullet2: "Diseño de APIs e integraciones REST para procesos empresariales de alto volumen",
         exp1Bullet3: "Automatización CI/CD en Azure DevOps y puesta en producción de agentes con Copilot Studio",
         // Role 2: Senior Consultant
-        exp2Date: "Mar 2022 - Feb 2026",
+        exp2Date: "Mar 2022<br>Feb 2026",
         exp2Role: "Senior Consultant",
         exp2Description: "Consultoría avanzada en Business Central y Microsoft Dynamics NAV, gestionando proyectos de implementación de principio a fin.",
         exp2Bullet1: "Gestión y liderazgo de proyectos de implementación ERP",
         exp2Bullet2: "Consultoría avanzada en Business Central y Dynamics NAV",
         exp2Bullet3: "Desarrollo de integraciones y soluciones personalizadas",
         // Role 3: Consultant
-        exp3Date: "Jun 2018 - Feb 2022",
+        exp3Date: "Jun 2018<br>Feb 2022",
         exp3Role: "Consultant",
         exp3Description: "Consultoría especializada en Microsoft Dynamics 365 y Microsoft Dynamics NAV, ayudando a empresas a implementar y optimizar sus sistemas ERP.",
         exp3Bullet1: "Implementación de Microsoft Dynamics 365 Business Central",
@@ -201,6 +213,19 @@ const translations = {
         footerMade: "Hecho en Vigo con HTML, CSS y JavaScript"
     },
     en: {
+        navAI: "AI",
+        chipAgents: "AI agents",
+        chipGenAI: "Generative AI",
+        aiTitle: "AI applied to ERP",
+        aiLead: "Beyond the demo: I bring AI into real business processes, with Business Central as the source of truth.",
+        ai1Title: "Copilot Studio agents in production",
+        ai1Text: "Agents connected to company processes, with REST integrations and controlled deployment from Azure DevOps.",
+        ai2Title: "Copilot and AI inside Business Central",
+        ai2Text: "Solution architecture where AI works on the ERP: Copilot features, process automation and the AL extensions that support them.",
+        ai3Title: "AI-assisted AL development",
+        ai3Text: "In my Waypoint and Showroom projects, the coding assistant reads the source code of an extension and generates the setup or the demo data you import into Business Central.",
+        aiCredsTitle: "Verifiable AI certifications",
+        skillCatAI: "Artificial Intelligence",
         prManual: 'User guide',
         navProjects: 'Projects',
         prEyebrow: 'Open source',
@@ -208,16 +233,15 @@ const translations = {
         prLead: 'Tools I build to get rid of repetitive work in Business Central projects.',
         prSeeAll: 'View projects',
         prDownloadApp: 'Download .app',
-        prMetaTitle: 'Projects | Castor Dafonte',
-        prMetaDescription: "Castor Dafonte's own projects: extensions and tools for Dynamics 365 Business Central.",
+        prMetaTitle: "Open-source projects for Business Central | Castor Dafonte",
+        prMetaDescription: "Waypoint (no-code setup wizards) and Showroom (AI demo data): free AL extensions for Dynamics 365 Business Central.",
         wpSub: 'Configurable Wizard for BC',
         srSub: 'Demo Data Generator for BC',
         wpDesc: 'No-code setup wizards for Business Central. At its core: your AI assistant reads the source code of an extension, writes the wizard and you import it into Business Central.',
         srDesc: 'Demo data for any Business Central extension. At its core: your AI assistant reads the source code, writes data that makes sense for the business and you import it.',
         // Meta tags
-        metaTitle: "Castor Dafonte | Software Architect | Dynamics 365 Business Central & Power Platform",
-        metaDescription: "Software Architect for Dynamics 365 Business Central and Power Platform. Over 8 years designing, integrating and deploying Microsoft solutions.",
-        metaKeywords: "Castor Dafonte, Microsoft Dynamics 365, Business Central, Power Platform, Dynamics NAV, ERP consultant, Microsoft 365, Power Apps, Power Automate, Power BI, Microsoft certifications, AI Transformation Leader, Agentic AI Business Solutions Architect, generative AI, Agentic AI, Power Platform Solution Architect, Power Platform Developer, Power Platform Functional Consultant, Power Platform App Maker, Microsoft 365 Administrator Expert, Teams Administrator, Dynamics 365 Business Central Functional Consultant, Microsoft Certified Expert, Microsoft Certified Associate, Microsoft certified Spain, MS-100, MS-101, Microsoft 365 Identity and Services, Microsoft 365 Mobility and Security, Microsoft exams passed",
+        metaTitle: "Castor Dafonte · AI & Business Central Software Architect",
+        metaDescription: "AI and Dynamics 365 Business Central software architect: Copilot Studio agents, Power Platform and open-source AL projects.",
 
         // Navigation
         navHome: "Home",
@@ -230,8 +254,8 @@ const translations = {
 
         // Hero Section
         heroTitle: "Castor Dafonte",
-        heroSubtitle: "Software Architect | Dynamics 365 Business Central & Power Platform",
-        heroDescription: "Software Architect specialized in Dynamics 365 Business Central, Power Platform and Artificial Intelligence. Over 8 years designing Microsoft enterprise solutions.",
+        heroSubtitle: "AI and Dynamics 365 Business Central Software Architect",
+        heroDescription: "I design AI agents and solutions on top of the ERP: Copilot Studio, Business Central and Power Platform. Over 8 years taking Microsoft solutions to production.",
         heroButtonContact: "Contact",
 
         // About Section
@@ -253,19 +277,19 @@ const translations = {
         exp1Bullet2: "Design of APIs and REST integrations for high-volume business processes",
         exp1Bullet3: "CI/CD automation in Azure DevOps and production deployment of Copilot Studio agents",
         // Role 2: Senior Consultant
-        exp2Date: "Mar 2022 - Feb 2026",
+        exp2Date: "Mar 2022<br>Feb 2026",
         exp2Role: "Senior Consultant",
-        exp2Description: "Advanced consulting in Business Central and Microsoft Dynamics NAV, managing end-to-end implementation projects.",
-        exp2Bullet1: "ERP implementation project management and leadership",
-        exp2Bullet2: "Advanced consulting in Business Central and Dynamics NAV",
-        exp2Bullet3: "Development of integrations and custom solutions",
+        exp2Description: "Technical lead for Business Central and Dynamics NAV projects end to end, from functional analysis with the business to production support.",
+        exp2Bullet1: "Technical leadership of Business Central implementations and upgrades for insurance, healthcare and retail customers",
+        exp2Bullet2: "AL extensions and REST integrations with corporate billing, CRM and BI systems",
+        exp2Bullet3: "Management of multi-company production environments and deployment processes",
         // Role 3: Consultant
-        exp3Date: "Jun 2018 - Feb 2022",
+        exp3Date: "Jun 2018<br>Feb 2022",
         exp3Role: "Consultant",
         exp3Description: "Specialized consulting in Microsoft Dynamics 365 and Microsoft Dynamics NAV, helping companies implement and optimize their ERP systems.",
-        exp3Bullet1: "Implementation of Microsoft Dynamics 365 Business Central",
-        exp3Bullet2: "Configuration and customization of Microsoft Dynamics NAV",
-        exp3Bullet3: "Development of solutions with Power Platform",
+        exp3Bullet1: "Implementation and setup of Dynamics NAV and Business Central in multi-company projects",
+        exp3Bullet2: "Custom C/AL and AL development: reports, workflows and functional changes",
+        exp3Bullet3: "Process automation and dashboards with Power Platform and Power BI",
 
         // Education Section
         educationTitle: "Education",
@@ -403,31 +427,19 @@ const translations = {
     }
 };
 
-// Language switcher functionality
-function getLanguageFromURL() {
-    const urlParams = new URLSearchParams(window.location.search);
-    return urlParams.get('lang');
-}
+// Cada idioma tiene su propia URL: las páginas /en/ se generan con tools/build.js
+let currentLang = document.documentElement.lang === 'en' ? 'en' : 'es';
 
-function getBrowserLanguage() {
-    const browserLang = navigator.language || navigator.userLanguage;
-    return browserLang.startsWith('es') ? 'es' : 'en';
+function alternateUrl(lang) {
+    const link = document.querySelector(`link[rel="alternate"][hreflang="${lang}"]`);
+    if (!link) return null;
+    // Ruta relativa al dominio actual para que funcione también en local
+    return new URL(link.href).pathname + window.location.hash;
 }
-
-let currentLang = getLanguageFromURL() || localStorage.getItem('preferredLanguage') || getBrowserLanguage();
 
 function switchLanguage(lang) {
-    currentLang = lang;
-    localStorage.setItem('preferredLanguage', lang);
-
-    // Update URL without reload
-    const url = new URL(window.location);
-    url.searchParams.set('lang', lang);
-    window.history.pushState({}, '', url);
-
-    updatePageContent();
-    updateLanguageButtons();
-    updateMetaTags();
+    const url = alternateUrl(lang);
+    if (lang !== currentLang && url) window.location.assign(url);
 }
 
 function updateLanguageButtons() {
@@ -436,24 +448,6 @@ function updateLanguageButtons() {
         btn.classList.toggle('active', isActive);
         btn.setAttribute('aria-pressed', String(isActive));
     });
-}
-
-function updateMetaTags() {
-    const t = translations[currentLang];
-    const isProjects = document.body.dataset.page === 'projects';
-    const title = isProjects ? t.prMetaTitle : t.metaTitle;
-    const description = isProjects ? t.prMetaDescription : t.metaDescription;
-    document.documentElement.lang = currentLang;
-    document.title = title;
-    document.querySelector('meta[name="description"]').content = description;
-    document.querySelector('meta[name="keywords"]').content = t.metaKeywords;
-    document.querySelector('meta[name="language"]').content = currentLang === 'es' ? 'Spanish' : 'English';
-
-    // Update Open Graph
-    document.querySelector('meta[property="og:title"]').content = title;
-    document.querySelector('meta[property="og:description"]').content = description;
-    document.querySelector('meta[property="twitter:title"]').content = title;
-    document.querySelector('meta[property="twitter:description"]').content = description;
 }
 
 function updatePageContent() {
@@ -489,7 +483,7 @@ function updatePageContent() {
     });
 
     // El resto son textos propios de la portada
-    if (document.body.dataset.page === 'projects') return;
+    if (document.body.dataset.page) return; // proyectos y páginas de proyecto
 
     // Hero
     document.querySelector('.hero-title').textContent = t.heroTitle;
@@ -595,7 +589,7 @@ function updatePageContent() {
 
     // Skills
     document.querySelector('#habilidades .section-title').textContent = t.skillsTitle;
-    const skillCategories = document.querySelectorAll('.skill-category h3');
+    const skillCategories = document.querySelectorAll('.skill-category:not(.skill-ai) h3');
     skillCategories[0].textContent = t.skillCat1;
     skillCategories[1].textContent = t.skillCat2;
     skillCategories[2].textContent = t.skillCat3;
@@ -625,9 +619,8 @@ function updatePageContent() {
     document.querySelector('.footer p').textContent = t.footerCopyright;
 }
 
-// Initialize language on page load
+// Enlaces antiguos con ?lang=en
 document.addEventListener('DOMContentLoaded', function () {
-    updatePageContent();
-    updateLanguageButtons();
-    updateMetaTags();
+    const requested = new URLSearchParams(window.location.search).get('lang');
+    if (requested === 'en' && currentLang !== 'en') switchLanguage('en');
 });

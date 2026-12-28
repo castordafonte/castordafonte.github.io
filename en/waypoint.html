@@ -1,0 +1,246 @@
+<!DOCTYPE html><html lang="en"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+
+    <!-- SEO Meta Tags -->
+    <title>Waypoint: setup wizard builder for Business Central</title>
+    <meta name="description" content="Free AL extension to build Assisted Setup wizards in Dynamics 365 Business Central without code, generated with AI from your own extension.">
+    <meta name="author" content="Castor Dafonte">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#f6f8fb" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#0b1120" media="(prefers-color-scheme: dark)">
+    <meta name="color-scheme" content="light dark">
+
+    <!-- Google Search Console Verification -->
+    <meta name="google-site-verification" content="Y0vDOIiHMZx0ZpnEfw2BaxDUkBju8koKyHHLoNokgQc">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://castordafonte.github.io/en/waypoint.html">
+    <meta property="og:title" content="Waypoint: setup wizard builder for Business Central">
+    <meta property="og:description" content="Free AL extension to build Assisted Setup wizards in Dynamics 365 Business Central without code, generated with AI from your own extension.">
+    <meta property="og:image" content="https://castordafonte.github.io/assets/images/og-waypoint.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:locale:alternate" content="es_ES">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://castordafonte.github.io/en/waypoint.html">
+    <meta property="twitter:title" content="Waypoint: setup wizard builder for Business Central">
+    <meta property="twitter:description" content="Free AL extension to build Assisted Setup wizards in Dynamics 365 Business Central without code, generated with AI from your own extension.">
+    <meta property="twitter:image" content="https://castordafonte.github.io/assets/images/og-waypoint.png">
+
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://castordafonte.github.io/en/waypoint.html">
+    <link rel="alternate" hreflang="es" href="https://castordafonte.github.io/waypoint.html">
+    <link rel="alternate" hreflang="en" href="https://castordafonte.github.io/en/waypoint.html">
+    <link rel="alternate" hreflang="x-default" href="https://castordafonte.github.io/en/waypoint.html">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&amp;family=Instrument+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+    <noscript><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&amp;family=Instrument+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"></noscript>
+    <link rel="preload" as="image" href="/assets/images/cd_logo_neon.png">
+
+    <!-- Schema.org structured data -->
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://castordafonte.github.io/en/waypoint.html#app",
+      "name": "Waypoint",
+      "description": "Free AL extension to build Assisted Setup wizards in Dynamics 365 Business Central without code, generated with AI from your own extension.",
+      "url": "https://castordafonte.github.io/en/waypoint.html",
+      "image": "https://castordafonte.github.io/assets/images/og-waypoint.png",
+      "inLanguage": "en",
+      "applicationCategory": "BusinessApplication",
+      "applicationSubCategory": "Dynamics 365 Business Central extension",
+      "operatingSystem": "Dynamics 365 Business Central 28+",
+      "softwareVersion": "28.0.8.0",
+      "downloadUrl": "https://castordafonte.github.io/assets/downloads/Waypoint_28.0.8.0.app",
+      "sameAs": "https://github.com/castordafonte/bc-waypoint",
+      "license": "https://opensource.org/licenses/MIT",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": 0,
+        "priceCurrency": "EUR"
+      },
+      "author": {
+        "@type": "Person",
+        "@id": "https://castordafonte.github.io/#person",
+        "name": "Castor Dafonte",
+        "url": "https://castordafonte.github.io/"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Castor Dafonte",
+          "item": "https://castordafonte.github.io/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Projects",
+          "item": "https://castordafonte.github.io/en/projects.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Waypoint",
+          "item": "https://castordafonte.github.io/en/waypoint.html"
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+
+    <!-- Theme bootstrap (avoids flash of wrong theme) -->
+    <script>
+        (function () {
+            try {
+                var t = localStorage.getItem('theme');
+                if (t === 'dark' || t === 'light') document.documentElement.setAttribute('data-theme', t);
+            } catch (e) { }
+        })();
+    </script>
+
+    <link rel="stylesheet" href="/styles.css?v=20261228a">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet" media="print" onload="this.media='all'">
+    <noscript><link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet"></noscript>
+</head>
+
+<body data-page="product">
+    <a class="skip-link" href="#contenido" data-i18n="skipLink">Skip to content</a>
+    <div class="scroll-progress" aria-hidden="true"></div>
+    <div class="bg-decor" aria-hidden="true">
+        <span class="blob blob-1"></span>
+        <span class="blob blob-2"></span>
+        <span class="blob blob-3"></span>
+    </div>
+
+    <header class="header">
+        <div class="container">
+            <nav class="nav" aria-label="Main">
+                <a href="/en/#inicio" class="brand" aria-label="Castor Dafonte - Home">
+                    <span class="brand-mark" aria-hidden="true">CD</span>
+                    <span class="brand-text">Castor <strong>Dafonte</strong></span>
+                </a>
+
+                <div class="nav-links" id="nav-links">
+                    <a href="/en/#ia" class="nav-link" data-i18n="navAI">AI</a>
+                    <a href="/en/projects.html" class="nav-link active" data-i18n="navProjects">Projects</a>
+                    <a href="/en/#sobre-mi" class="nav-link" data-i18n="navAbout">About</a>
+                    <a href="/en/#experiencia" class="nav-link" data-i18n="navExperience">Experience</a>
+                    <a href="/en/#certificaciones" class="nav-link" data-i18n="navCertifications">Certifications</a>
+                    <a href="/en/#habilidades" class="nav-link" data-i18n="navSkills">Skills</a>
+                    <a href="/en/#contacto" class="nav-link nav-link-cta" data-i18n="navContact">Contact</a>
+                </div>
+
+                <div class="nav-actions">
+                    <div class="language-switcher" role="group" aria-label="Language">
+                        <button class="lang-btn" data-lang="es" onclick="switchLanguage('es')" title="Español" aria-pressed="false">ES</button>
+                        <button class="lang-btn active" data-lang="en" onclick="switchLanguage('en')" title="English" aria-pressed="true">EN</button>
+                    </div>
+                    <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Toggle theme">
+                        <i class="fas fa-moon theme-icon-dark" aria-hidden="true"></i>
+                        <i class="fas fa-sun theme-icon-light" aria-hidden="true"></i>
+                    </button>
+                    <button class="mobile-menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main id="contenido">
+        <article class="container product">
+            <p><a href="/en/projects.html">All projects</a></p>
+            <h1>No-code setup wizards for Business Central</h1>
+            <p>Waypoint is an open-source extension that builds <strong>Assisted Setup</strong> wizards from data. Your AI coding assistant reads the AL source of an extension, writes the wizard and you import it into Business Central.</p>
+            <div class="project-actions">
+                <a href="/assets/downloads/Waypoint_28.0.8.0.app" download="" class="btn btn-primary">Download Waypoint 28.0.8.0 (.app)</a>
+                <a href="https://github.com/castordafonte/bc-waypoint" target="_blank" rel="noopener" class="btn btn-outline">Source code on GitHub</a>
+                <a href="/manual-waypoint-en.html" class="btn btn-outline">User guide</a>
+            </div>
+            <img src="/assets/images/projects/waypoint/review.jpg" alt="A Waypoint setup wizard card in Business Central">
+            <h2>The problem it solves</h2>
+            <p>Every implementation ends with yet another NavigatePage wizard, or a Configuration Questionnaire in Excel. Waypoint replaces both with one generic runner that reads its steps from setup tables: it opens pages, checks fields, shows help texts and applies default values.</p>
+            <h2>How to generate a wizard with AI</h2>
+            <ol><li>Choose the installed extension in <strong>Generate with AI</strong>.</li><li>Export the template and the instructions into your AL project.</li><li>Ask GitHub Copilot, Claude Code or any coding assistant to follow them.</li><li>Import the JSON, review it and enable it.</li></ol><p>Business Central sends nothing to any AI service, and the template only holds metadata, never business records.</p>
+            <h2>Features</h2>
+            <ul class="plain"><li>Field checks, help texts and default values that only fill blank fields.</li><li>Works with standard pages, AppSource apps and per-tenant extensions, with no dependencies.</li><li>JSON export and import between environments, validated before any data is written.</li><li>English and Spanish interface. Requires Business Central 28 or later. MIT license.</li></ul>
+            <h2>Frequently asked questions</h2>
+            <h3>Is Waypoint free?</h3>
+            <p>Yes. It is open source under the MIT license.</p>
+            <h3>Does Business Central need to connect to an AI service?</h3>
+            <p>No. The AI runs in your code editor; Business Central only exports and imports files.</p>
+            <h3>How do I install it?</h3>
+            <p>Download the .app file and add it from Extension Management with Upload Extension.</p>
+            <p>Built by <a href="/en/">Castor Dafonte</a>, AI and Business Central software architect.</p>
+        </article>
+    </main>
+
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="/en/#inicio" class="brand" aria-label="Castor Dafonte - Home">
+                        <span class="brand-mark" aria-hidden="true">CD</span>
+                        <span class="brand-text">Castor <strong>Dafonte</strong></span>
+                    </a>
+                    <span class="footer-tagline" data-i18n="footerTagline">Software Architect · Dynamics 365 Business Central &amp; Power Platform</span>
+                </div>
+                <nav class="footer-nav" aria-label="Footer">
+                    <a href="/en/#ia" class="footer-link" data-i18n="navAI">AI</a>
+                    <a href="/en/projects.html" class="footer-link" data-i18n="navProjects">Projects</a>
+                    <a href="/en/#sobre-mi" class="footer-link" data-i18n="navAbout">About</a>
+                    <a href="/en/#experiencia" class="footer-link" data-i18n="navExperience">Experience</a>
+                    <a href="/en/#certificaciones" class="footer-link" data-i18n="navCertifications">Certifications</a>
+                    <a href="/en/#habilidades" class="footer-link" data-i18n="navSkills">Skills</a>
+                    <a href="/en/#contacto" class="footer-link" data-i18n="navContact">Contact</a>
+                </nav>
+                <div class="footer-social">
+                    <a href="https://github.com/castordafonte" target="_blank" rel="noopener" class="social-link" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="https://linkedin.com/in/castordafonte" target="_blank" rel="noopener" class="social-link" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                    <a href="https://learn.microsoft.com/es-es/users/castordafonte/" target="_blank" rel="noopener" class="social-link" aria-label="Microsoft Learn"><i class="fab fa-microsoft"></i></a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p data-i18n="footerCopyright">© 2026 Castor Dafonte. All rights reserved.</p>
+                <span class="footer-made" data-i18n="footerMade">Made in Vigo with HTML, CSS and JavaScript</span>
+            </div>
+        </div>
+    </footer>
+
+    <button class="scroll-to-top" id="scroll-to-top" type="button" aria-label="Back to top">
+        <i class="fas fa-arrow-up" aria-hidden="true"></i>
+    </button>
+
+    <script src="/translations.js?v=20261228a" defer=""></script>
+    <script src="/script.js?v=20261228a" defer=""></script>
+
+
+
+
+</body></html>
