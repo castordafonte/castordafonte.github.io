@@ -16,7 +16,7 @@ const write = (f, s) => {
 const urlOf = f => SITE + '/' + f.replace(/(^|\/)index\.html$/, '$1');
 
 // Página española -> página inglesa
-const EN = { 'index.html': 'en/index.html', 'proyectos.html': 'en/projects.html', 'waypoint.html': 'en/waypoint.html', 'showroom.html': 'en/showroom.html' };
+const EN = { 'index.html': 'en/index.html', 'proyectos.html': 'en/projects.html', 'waypoint.html': 'en/waypoint.html', 'showroom.html': 'en/showroom.html', 'dojo.html': 'en/dojo.html' };
 
 function setHead(doc, { title, description, es, en, url, image, ld }) {
   const set = (sel, attr, value) => { const el = doc.querySelector(sel); if (el) el.setAttribute(attr, value); };
@@ -48,7 +48,7 @@ function productMain(name, lang) {
             <p>${t.intro}</p>
             <div class="project-actions">
                 <a href="assets/downloads/${Name}_${p.version}.app" download class="btn btn-primary">${en ? 'Download' : 'Descargar'} ${Name} ${p.version} (.app)</a>
-                <a href="https://github.com/castordafonte/bc-${name}" target="_blank" rel="noopener" class="btn btn-outline">${en ? 'Source code on GitHub' : 'Código en GitHub'}</a>
+                <a href="https://github.com/castordafonte/${p.repo || 'bc-' + name}" target="_blank" rel="noopener" class="btn btn-outline">${en ? 'Source code on GitHub' : 'Código en GitHub'}</a>
                 <a href="manual-${name}${en ? '-en' : ''}.html" class="btn btn-outline">${en ? 'User guide' : 'Manual de uso'}</a>
             </div>
             <img src="assets/images/projects/${name}/${t.shot}" alt="${t.shotAlt}">
@@ -74,7 +74,7 @@ function productHead(doc, name, lang) {
           applicationCategory: 'BusinessApplication', applicationSubCategory: 'Dynamics 365 Business Central extension',
           operatingSystem: 'Dynamics 365 Business Central 28+', softwareVersion: p.version,
           downloadUrl: `${SITE}/assets/downloads/${Name}_${p.version}.app`,
-          sameAs: `https://github.com/castordafonte/bc-${name}`, license: 'https://opensource.org/licenses/MIT',
+          sameAs: `https://github.com/castordafonte/${p.repo || 'bc-' + name}`, license: 'https://opensource.org/licenses/MIT',
           isAccessibleForFree: true, offers: { '@type': 'Offer', price: 0, priceCurrency: 'EUR' },
           author: { '@type': 'Person', '@id': SITE + '/#person', name: 'Castor Dafonte', url: SITE + '/' }
         },
@@ -156,7 +156,7 @@ for (const [es, en] of Object.entries(EN)) {
 
 // ---------- Sitemap ----------
 const today = new Date().toISOString().slice(0, 10);
-const pairs = [...Object.entries(EN).map(([a, b]) => [a, b]), ['manual-waypoint.html', 'manual-waypoint-en.html'], ['manual-showroom.html', 'manual-showroom-en.html']];
+const pairs = [...Object.entries(EN).map(([a, b]) => [a, b]), ['manual-waypoint.html', 'manual-waypoint-en.html'], ['manual-showroom.html', 'manual-showroom-en.html'], ['manual-dojo.html', 'manual-dojo-en.html']];
 const entry = (u, es, en) => `  <url>
     <loc>${u}</loc>
     <lastmod>${today}</lastmod>

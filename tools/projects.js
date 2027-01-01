@@ -57,5 +57,35 @@ module.exports = {
       ],
       faq: [['Is Showroom free?', 'Yes. It is open source under the MIT license.'], ['Can I use it in production?', 'It is meant for sandboxes and test companies: it does not delete the records it creates.'], ['How do I install it?', 'Download the .app file and add it from Extension Management with Upload Extension.']]
     }
+  },
+  dojo: {
+    version: '28.0.8.0',
+    repo: 'bc-dojo-training',
+    es: {
+      title: 'Dojo: entrenamiento práctico dentro de Business Central',
+      description: 'Extensión AL gratuita para aprender Dynamics 365 Business Central haciendo: ejercicios con documentos reales, comprobados en tus tablas, con puntos y cinturones.',
+      h1: 'Aprende Business Central haciéndolo',
+      intro: 'Dojo es una extensión open source que convierte Business Central en un campo de entrenamiento. Cada ejercicio es una tarea real: la haces en tu sandbox y el Dojo comprueba el resultado en las tablas.',
+      shot: 'es/exercise-list.jpg', shotAlt: 'Lista de ejercicios del Dojo en Business Central',
+      sections: [
+        ['Qué problema resuelve', '<p>La formación en Business Central suele quedarse en vídeos y teoría, y nadie comprueba si el usuario sabe hacer la tarea en el sistema. El Dojo pide hacerla de verdad y revisa los movimientos y documentos que han quedado registrados.</p>'],
+        ['Cómo se entrena', '<ol><li>Elige un ejercicio de la lista o continúa el entrenamiento.</li><li>Lee el enunciado y, si lo necesitas, la lección de Microsoft Learn enlazada.</li><li>Haz la tarea en las páginas estándar de Business Central.</li><li>Pulsa <strong>Comprobar mi trabajo</strong> y suma puntos para el siguiente cinturón.</li></ol>'],
+        ['Características', '<ul class="plain"><li>19 ejercicios y 570 puntos: datos maestros, ventas, compras, cobros, pagos, conciliación, dimensiones, grupos contables, IVA y cierre.</li><li>Solo cuenta lo creado o modificado después de empezar el ejercicio.</li><li>No envía nada fuera de Business Central.</li><li>Interfaz en español e inglés. Requiere Business Central 28 o posterior. Licencia MIT.</li></ul>']
+      ],
+      faq: [['¿Dojo es gratis?', 'Sí. Es open source con licencia MIT.'], ['¿Se puede usar en producción?', 'Úsalo en un sandbox o en una empresa de demostración: los ejercicios registran documentos reales.'], ['¿Cómo se instala?', 'Descarga el fichero .app, súbelo desde Gestión de extensiones, asigna el conjunto de permisos DOJ Dojo y ejecuta Configurar el Dojo.']]
+    },
+    en: {
+      title: 'Dojo: hands-on training inside Business Central',
+      description: 'Free AL extension to learn Dynamics 365 Business Central by doing: exercises with real documents, checked in your tables, with points and belts.',
+      h1: 'Learn Business Central by doing it',
+      intro: 'Dojo is an open-source extension that turns Business Central into a training ground. Each exercise is a real task: you do it in your sandbox and the Dojo checks the result in the tables.',
+      shot: 'exercise-list.jpg', shotAlt: 'Dojo exercise list in Business Central',
+      sections: [
+        ['The problem it solves', '<p>Business Central training often stops at videos and theory, and nobody checks whether the user can actually do the task in the system. The Dojo asks you to do it and reviews the entries and documents it left behind.</p>'],
+        ['How to train', '<ol><li>Pick an exercise from the list or continue your training.</li><li>Read the statement and, if you need it, the linked Microsoft Learn lesson.</li><li>Do the task on the standard Business Central pages.</li><li>Choose <strong>Check My Work</strong> and earn points towards the next belt.</li></ol>'],
+        ['Features', '<ul class="plain"><li>19 exercises and 570 points: master data, sales, purchases, payments, bank reconciliation, dimensions, posting groups, VAT and year-end closing.</li><li>Only what you create or change after starting the exercise counts.</li><li>Nothing is sent outside Business Central.</li><li>English and Spanish interface. Requires Business Central 28 or later. MIT license.</li></ul>']
+      ],
+      faq: [['Is Dojo free?', 'Yes. It is open source under the MIT license.'], ['Can I use it in production?', 'Use a sandbox or a demo company: the exercises post real documents.'], ['How do I install it?', 'Download the .app file, add it from Extension Management, assign the DOJ Dojo permission set and run Set Up the Dojo.']]
+    }
   }
 };

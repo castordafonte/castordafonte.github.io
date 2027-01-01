@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dojo user guide – Hands-on training for BC | Castor Dafonte</title>
+    <meta name="description" content="Dojo user guide: learn Dynamics 365 Business Central with 19 exercises checked on your own data, step by step with screenshots.">
+    <link rel="canonical" href="https://castordafonte.github.io/manual-dojo-en.html">
+    <link rel="alternate" hreflang="es" href="https://castordafonte.github.io/manual-dojo.html">
+    <link rel="alternate" hreflang="en" href="https://castordafonte.github.io/manual-dojo-en.html">
+    <link rel="alternate" hreflang="x-default" href="https://castordafonte.github.io/manual-dojo-en.html">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://castordafonte.github.io/manual-dojo-en.html">
+    <meta property="og:title" content="Dojo user guide – Hands-on training for BC | Castor Dafonte">
+    <meta property="og:description" content="Dojo user guide: learn Dynamics 365 Business Central with 19 exercises checked on your own data, step by step with screenshots.">
+    <meta property="og:image" content="https://castordafonte.github.io/assets/images/og-dojo.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Dojo user guide – Hands-on training for BC", "description": "Dojo user guide: learn Dynamics 365 Business Central with 19 exercises checked on your own data, step by step with screenshots.", "url": "https://castordafonte.github.io/manual-dojo-en.html", "inLanguage": "en", "author": {"@type": "Person", "@id": "https://castordafonte.github.io/#person", "name": "Castor Dafonte", "url": "https://castordafonte.github.io/"}, "about": {"@id": "https://castordafonte.github.io/en/dojo.html#app"}}</script>
+    <link rel="stylesheet" href="styles.css?v=20261228b">
+    <script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+</head>
+<body>
+    <main class="container manual">
+        <p><a href="dojo.html">&larr; Dojo</a> · <a href="manual-dojo.html" hreflang="es">Español</a></p>
+        <h1>Dojo<span class="title-sub">Hands-on Training for BC &middot; User guide</span></h1>
+        <p>The Dojo turns Business Central into a training ground: you do real tasks and it checks the result in your tables. Use a sandbox or a demo company, because the exercises post documents.</p>
+        <h2>1. Install and set up</h2>
+        <ol><li>In <strong>Extension Management</strong>, upload the <code>.app</code> file.</li><li>Assign the <strong>DOJ Dojo</strong> permission set.</li><li>From <strong>Assisted Setup</strong>, run <strong>Set Up the Dojo</strong>.</li></ol>
+        <img src="assets/images/projects/dojo/welcome.jpg" style="max-width:480px" alt="Welcome step of the wizard" loading="lazy">
+        <h2>2. Choose an exercise</h2>
+        <p>Search for <strong>Dojo Exercises</strong> and pick one, or choose <strong>Continue Training</strong>.</p>
+        <img src="assets/images/projects/dojo/exercise-list.jpg" alt="Exercise list with belt, points and status" loading="lazy">
+        <h2>3. Train step by step</h2>
+        <p>Choose <strong>Train Step by Step</strong>. The wizard shows the statement and the Microsoft Learn lesson.</p>
+        <img src="assets/images/projects/dojo/statement.jpg" alt="Exercise statement" loading="lazy">
+        <p>On the next step open the practice page and do the task. Reading the hint halves the points of the exercise.</p>
+        <img src="assets/images/projects/dojo/practice.jpg" alt="Practice step with the page link" loading="lazy">
+        <h2>4. Check your work</h2>
+        <p>Choose <strong>Check My Work</strong>. Only what you created or changed after starting counts. <strong>Reset My Progress</strong> clears points and progress, not the posted documents.</p>
+        <img src="assets/images/projects/dojo/result.jpg" alt="Result with every check passed" loading="lazy">
+        <h2>5. The 19 exercises</h2>
+        <h3>White belt (10 points)</h3>
+        <ul>
+            <li><strong>Create a customer.</strong> Create a new customer that is ready to invoice: give it a name, an address and a city, and make sure it has a general business posting group, a customer posting group and payment terms. <a href="https://learn.microsoft.com/training/modules/trade-master-data-dynamics-365-business-central/" target="_blank" rel="noopener">Microsoft Learn</a></li>
+            <li><strong>Create an item.</strong> Create a new item you can sell: give it a description, a base unit of measure and a unit price, and make sure it has a general product posting group and an inventory posting group. <a href="https://learn.microsoft.com/training/modules/trade-master-data-dynamics-365-business-central/" target="_blank" rel="noopener">Microsoft Learn</a></li>
+            <li><strong>Create a vendor.</strong> Create a new vendor you can buy from: give it a name, and make sure it has a general business posting group, a vendor posting group and payment terms. <a href="https://learn.microsoft.com/training/modules/trade-master-data-dynamics-365-business-central/" target="_blank" rel="noopener">Microsoft Learn</a></li>
+        </ul>
+        <h3>Yellow belt (20 points)</h3>
+        <ul>
+            <li><strong>Post a sales invoice.</strong> Sell an item to a customer with a sales invoice and post it. The invoice must have at least one item line with an amount. <a href="https://learn.microsoft.com/training/modules/ship-invoice-items-dynamics-365-business-central/" target="_blank" rel="noopener">Microsoft Learn</a></li>
+            <li><strong>Post a purchase invoice.</strong> Buy an item from a vendor with a purchase invoice and post it. Write the number of the vendor invoice and add at least one item line. <a href="https://learn.microsoft.com/training/modules/receive-invoice-dynamics-d365-business-central/" target="_blank" rel="noopener">Microsoft Learn</a></li>
+            <li><strong>Ship and invoice a sales order.</strong> Create a sales order, ship the items and invoice the order. The Dojo looks for the shipment and the invoice of the same order. <a href="https://learn.microsoft.com/training/modules/ship-invoice-items-dynamics-365-business-central/" target="_blank" rel="noopener">Microsoft Learn</a></li>
+            <li><strong>Receive a purchase order in two parts.</strong> A delivery arrives incomplete. Receive part of a purchase order, receive the rest later and invoice the same order. <a href="https://learn.microsoft.com/training/modules/receive-invoice-dynamics-d365-business-central/" target="_blank" rel="noopener">Microsoft Learn</a></li>
+        </ul>
+        <h3>Orange belt (30 points)</h3>
+        <ul>
+            <li><strong>Apply a customer payment.</strong> A customer pays an open invoice. Post the payment in the cash receipt journal and apply it to the invoice so that both entries are closed. <a href="https://learn.microsoft.com/training/modules/enter-payments-dynamics-365-business-central/" target="_blank" rel="noopener">Microsoft Learn</a></li>
+            <li><strong>Post a credit memo applied to an invoice.</strong> A customer returns part of an invoice. Post a sales credit memo and apply it to the posted invoice, so that the credit memo entry is closed. If your country version asks for it, also write the invoice in Corrected Invoice No. <a href="https://learn.microsoft.com/training/modules/enter-payments-dynamics-365-business-central/" target="_blank" rel="noopener">Microsoft Learn</a></li>
+            <li><strong>Cancel a posted sales invoice.</strong> An invoice was posted by mistake and the customer has not paid it. Cancel it so that Business Central posts the corrective credit memo for you. The practice page only shows invoices that are still open. <a href="https://learn.microsoft.com/training/modules/ship-invoice-items-dynamics-365-business-central/" target="_blank" rel="noopener">Microsoft Learn</a></li>
+            <li><strong>Pay a vendor invoice.</strong> Pay an open vendor invoice. Post the payment in the payment journal and apply it to the invoice so that both entries are closed. <a href="https://learn.microsoft.com/training/modules/enter-payments-dynamics-365-business-central/" target="_blank" rel="noopener">Microsoft Learn</a></li>
+            <li><strong>Reconcile a bank account.</strong> Reconcile a bank account: enter the statement date and ending balance, match at least one statement line with a bank ledger entry and post the reconciliation. <a href="https://learn.microsoft.com/training/modules/bank-reconciliation-dynamics-365-business-central/" target="_blank" rel="noopener">Microsoft Learn</a></li>
+        </ul>
+        <h3>Green belt (40 points)</h3>
+        <ul>
+            <li><strong>Set up a general posting group.</strong> Your company starts selling a new kind of product. Create a general product posting group and its general posting setup with the sales, purchase and cost of goods sold accounts. <a href="https://learn.microsoft.com/training/modules/posting-groups-dynamics-365-business-central/" target="_blank" rel="noopener">Microsoft Learn</a></li>
+            <li><strong>Set up and assign a customer posting group.</strong> Create a customer posting group with its receivables account, and assign it to a customer. <a href="https://learn.microsoft.com/training/modules/posting-groups-dynamics-365-business-central/" target="_blank" rel="noopener">Microsoft Learn</a></li>
+            <li><strong>Set up a VAT posting combination.</strong> Add a new VAT posting setup combination with a VAT percentage, a sales VAT account and a purchase VAT account. Use a VAT product posting group that has no line yet for your business group, or create one first with the second practice link. <a href="https://learn.microsoft.com/dynamics365/business-central/finance-setup-vat" target="_blank" rel="noopener">Microsoft Learn</a></li>
+            <li><strong>Make a dimension mandatory.</strong> No sale to a customer may be posted without a dimension value. Set a default dimension with mandatory value on the customer, and post a sales invoice to that customer. <a href="https://learn.microsoft.com/training/modules/dimensions-dynamics-365-business-central/" target="_blank" rel="noopener">Microsoft Learn</a></li>
+        </ul>
+        <h3>Black belt (50 points)</h3>
+        <ul>
+            <li><strong>Close a fiscal year.</strong> Close the oldest open fiscal year in the accounting periods, so that nobody can change its periods any more. <a href="https://learn.microsoft.com/training/modules/close-fiscal-year-dynamics-365-business-central/" target="_blank" rel="noopener">Microsoft Learn</a></li>
+            <li><strong>Close the income statement.</strong> Transfer the result of a closed fiscal year to the balance sheet with the Close Income Statement batch job. If it leaves lines in the general journal, post them. <a href="https://learn.microsoft.com/training/modules/close-fiscal-year-dynamics-365-business-central/" target="_blank" rel="noopener">Microsoft Learn</a></li>
+            <li><strong>Post the VAT settlement.</strong> The VAT period is over. Calculate and post the VAT settlement, so that the open VAT entries are closed against the settlement account. <a href="https://learn.microsoft.com/training/modules/settlements-dynamics-365-business-central/" target="_blank" rel="noopener">Microsoft Learn</a></li>
+        </ul>
+    </main>
+</body>
+</html>
