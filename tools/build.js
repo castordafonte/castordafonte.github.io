@@ -47,7 +47,7 @@ function productMain(name, lang) {
             <h1>${t.h1}</h1>
             <p>${t.intro}</p>
             <div class="project-actions">
-                <a href="assets/downloads/${Name}_${p.version}.app" download class="btn btn-primary">${en ? 'Download' : 'Descargar'} ${Name} ${p.version} (.app)</a>
+                <a href="assets/downloads/${Name}_${p.version}.app" download class="btn btn-primary">${en ? 'Download' : 'Descargar'} ${Name} (.app)</a>
                 <a href="https://github.com/castordafonte/${p.repo || 'bc-' + name}" target="_blank" rel="noopener" class="btn btn-outline">${en ? 'Source code on GitHub' : 'Código en GitHub'}</a>
                 <a href="manual-${name}${en ? '-en' : ''}.html" class="btn btn-outline">${en ? 'User guide' : 'Manual de uso'}</a>
             </div>
